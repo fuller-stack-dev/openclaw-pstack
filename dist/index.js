@@ -432,7 +432,7 @@ var contracts_default = {
       id: "comment-sicko",
       label: "Native comment reviewer (ported from upstream comment-sicko)",
       upstream: "agents/comment-sicko.md",
-      upstreamSha256: "3e239e40b7b4b9beb2cf7f3ccc57f2388eb8b69bd1ba8ae888ef87ef6e0e2116",
+      upstreamSha256: "0fb37221ab2a9159714d38f1528898e82b9758b5750f244bbe2e575bb593a1de",
       instructionsFile: "native/agents/comment-sicko.md",
       routingRole: "judgment and prose",
       readOnly: true,
@@ -445,7 +445,7 @@ var contracts_default = {
       id: "poteto-agent",
       label: "Native pstack delegate (ported from upstream poteto-agent)",
       upstream: "agents/poteto-agent.md",
-      upstreamSha256: "979f18abd000d185a0b4c41a2a4111c0910596a7f5c81cbb571885bc721b2bf7",
+      upstreamSha256: "369065b46c217a5898cb1a400652c3399449252f4d5dbf8937eb8d4922d3cf6b",
       instructionsFile: "native/agents/poteto-agent.md",
       routingRole: "assigned",
       readOnly: false,
@@ -2662,6 +2662,7 @@ var routes_default = {
     "ketchup-video",
     "in-your-own-words",
     "sharpen",
+    "reframe",
     "bro",
     "unslop",
     "technical-writing",
@@ -2789,7 +2790,8 @@ var routes_default = {
     "unslop",
     "create-formal-verification-skill",
     "statechart",
-    "ketchup-video"
+    "ketchup-video",
+    "reframe"
   ]
 };
 
@@ -4002,6 +4004,7 @@ function envelopeSchema(role2, setup) {
     }
   };
 }
+var RETAINED_REFERENCES = /^(?:how|why|reflect)\/references\//;
 var HOW_ANGLES = ["entry points and control flow", "data model, state and persistence", "integrations, boundaries and ownership", "failure paths, retries and tests"];
 var data = (value) => value.replaceAll("PSTACK_SNAPSHOT", "PSTACK\\u005fSNAPSHOT");
 var fence = (value) => {
@@ -4058,7 +4061,7 @@ function childTask(record, view, slot, root2, task, source) {
   const self = { record, view }, kind = record.setup.kind, job = view.jobs.find((j) => j.id === slot);
   const semantics = interrogateSemantics(record.setup);
   const native = (section) => join8(root2, section === "interrogate" ? interrogateSemantics(record.setup).recipe : "skills/pstack/native/workflows.md") + " (section `" + section + "`)";
-  const upstream = (path) => path.startsWith("interrogate/references/") ? join8(root2, semantics.references, path.slice("interrogate/references/".length)) : join8(root2, "skills/pstack/upstream/skills", path);
+  const upstream = (path) => path.startsWith("interrogate/references/") ? join8(root2, semantics.references, path.slice("interrogate/references/".length)) : RETAINED_REFERENCES.test(path) ? join8(root2, "skills/pstack/native/legacy", path.replace("/references/", "/")) : join8(root2, "skills/pstack/upstream/skills", path);
   const out = join8(record.owner.workspace, ".pstack-artifacts", record.id, slot.replace(/[^a-z0-9-]/g, "-"));
   const lines = [];
   if (source) ({ record, view } = source);

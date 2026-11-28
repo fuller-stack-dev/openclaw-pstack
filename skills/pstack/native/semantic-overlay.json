@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "kind": "upstream-rule-overlay",
-  "upstreamCommit": "c742dd61706fbacc1b95f1a20b7b988cf096ce6c",
+  "upstreamCommit": "9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc",
   "extraction": "Each line of a pinned UTF-8 upstream file that contains the word must, mustn't, required or never in any letter case.",
   "files": [
     {
       "path": "README.md",
-      "sha256": "7209937a990b0fee0c16702b8f9e8d75737627f99611cc04ac3a27408f6a23d3",
+      "sha256": "3b21e8b4c6f894b4f3c44fbfd85ab49ad4aed6c329b27933b3134ee039083dd2",
       "rules": [
         {
           "id": "r-6b3db03be95e747d",
@@ -21,7 +21,7 @@
     },
     {
       "path": "agents/comment-sicko.md",
-      "sha256": "3e239e40b7b4b9beb2cf7f3ccc57f2388eb8b69bd1ba8ae888ef87ef6e0e2116",
+      "sha256": "0fb37221ab2a9159714d38f1528898e82b9758b5750f244bbe2e575bb593a1de",
       "rules": [
         {
           "id": "r-7ef34bb6296098cc",
@@ -93,7 +93,7 @@
     },
     {
       "path": "automations/benny/FOR_AGENTS.md",
-      "sha256": "a125e317dec1b8731fdc71f404c669f1127a73af932f7a7b8b8744a5542328a7",
+      "sha256": "17d370bf1d97e12924a5b291fa183f2270c310836c3355617fcc97d65b0b2bd1",
       "rules": [
         {
           "id": "r-10ba79c4ded68059",
@@ -115,7 +115,7 @@
           ]
         },
         {
-          "id": "r-5ed84206e1341895",
+          "id": "r-f159474420b6ce49",
           "line": 32,
           "map": [
             {
@@ -173,7 +173,7 @@
     },
     {
       "path": "automations/benny/skills/reproduce-and-fix-issues/SKILL.md",
-      "sha256": "1363cc07343fe86aab42853b1bd4563288cbcbdf12f1c265b3b3b1afa25c09cb",
+      "sha256": "809659da0bbd0303d2a42dbe380dd117ae06b6fa3e19e4a31832a2756ae841fe",
       "rules": [
         {
           "id": "r-b19373adbda9afbc",
@@ -521,7 +521,7 @@
     },
     {
       "path": "automations/benny/skills/setup-benny/SKILL.md",
-      "sha256": "5a3cbe63360c9f6373b6cb6c79a1eaf7e0eba181bfaa1577e2e6431af3407282",
+      "sha256": "1b1298536804eef289718f497a42f48aec135c8f4175b03e5ecfa11075758c59",
       "rules": [
         {
           "id": "r-7798b4f3457a93f4",
@@ -556,7 +556,7 @@
         },
         {
           "id": "r-d06e49575ad5e2c2",
-          "line": 61,
+          "line": 60,
           "map": [
             {
               "native": "automation/benny.md",
@@ -566,7 +566,7 @@
         },
         {
           "id": "r-6e80babb08893531",
-          "line": 67,
+          "line": 66,
           "map": [
             {
               "same": "r-9bee74c8a18507bc"
@@ -575,7 +575,7 @@
         },
         {
           "id": "r-05e67a332c0b7ddf",
-          "line": 69,
+          "line": 68,
           "map": [
             {
               "native": "automation/benny.md",
@@ -585,7 +585,7 @@
         },
         {
           "id": "r-1201573b764d34f7",
-          "line": 88,
+          "line": 87,
           "map": [
             {
               "same": "r-71b7c0519a9a31d7"
@@ -594,7 +594,7 @@
         },
         {
           "id": "r-110d0ec4dbd0c547",
-          "line": 90,
+          "line": 89,
           "map": [
             {
               "native": "automation/benny.md",
@@ -604,7 +604,7 @@
         },
         {
           "id": "r-5fc2fc09d309efa0",
-          "line": 92,
+          "line": 91,
           "map": [
             {
               "same": "r-05e67a332c0b7ddf"
@@ -613,7 +613,7 @@
         },
         {
           "id": "r-47303e0330136cc0",
-          "line": 94,
+          "line": 93,
           "map": [
             {
               "exclude": "non-normative",
@@ -623,7 +623,7 @@
         },
         {
           "id": "r-69dc41427af0e207",
-          "line": 105,
+          "line": 104,
           "map": [
             {
               "native": "automation/benny.md",
@@ -633,7 +633,7 @@
         },
         {
           "id": "r-6250a0fca3f4b4e6",
-          "line": 106,
+          "line": 105,
           "map": [
             {
               "same": "r-69dc41427af0e207"
@@ -642,7 +642,7 @@
         },
         {
           "id": "r-ffdcaf6ede9429d6",
-          "line": 114,
+          "line": 113,
           "map": [
             {
               "native": "automation/benny.md",
@@ -656,7 +656,7 @@
         },
         {
           "id": "r-55c807cf11ca545e",
-          "line": 149,
+          "line": 148,
           "map": [
             {
               "native": "automation/benny.md",
@@ -666,7 +666,7 @@
         },
         {
           "id": "r-d2f583f6d992d881",
-          "line": 165,
+          "line": 164,
           "map": [
             {
               "native": "automation/benny.md",
@@ -679,7 +679,7 @@
         },
         {
           "id": "r-2b9bdca34fb30176",
-          "line": 198,
+          "line": 197,
           "map": [
             {
               "same": "r-10ba79c4ded68059"
@@ -688,7 +688,7 @@
         },
         {
           "id": "r-b65900b57906aa87",
-          "line": 212,
+          "line": 211,
           "map": [
             {
               "same": "r-10ba79c4ded68059"
@@ -697,7 +697,7 @@
         },
         {
           "id": "r-ab9a4d743f10175a",
-          "line": 246,
+          "line": 245,
           "map": [
             {
               "native": "contract.md",
@@ -709,7 +709,7 @@
     },
     {
       "path": "automations/benny/skills/triage-issue-reports/SKILL.md",
-      "sha256": "216a758b8711e64d19a55e6032c496527daac6364d010611040f3c04ef1a448f",
+      "sha256": "e88bb1ccc619f93d4b787bd9156fba5159f061c653fca00b6f08c65b6c77701a",
       "rules": [
         {
           "id": "r-7422b30f7f4774d2",
@@ -942,7 +942,7 @@
     },
     {
       "path": "docs/guide/01-setup.md",
-      "sha256": "384655bdecc713122ca69a485723c58462002a1d512415e94e48597d0dce2fa5",
+      "sha256": "86f1343beb84df874b9f31b9ad53dc85852a68b004cd974fb37ee130f252de0c",
       "rules": [
         {
           "id": "r-568087f95058546b",
@@ -957,7 +957,7 @@
     },
     {
       "path": "docs/guide/02-poteto-mode.md",
-      "sha256": "d168829def6c410b1afd87d1a6eb297df385f89faa9b31260684074e9e4eb52a",
+      "sha256": "264e3127a8fdfa6e3e2ac64645ae81e4f5fb8a3e6f00d5f98f7ffc528c8da8ff",
       "rules": [
         {
           "id": "r-262faf539fb0b7eb",
@@ -972,14 +972,14 @@
     },
     {
       "path": "docs/guide/03-understand.md",
-      "sha256": "1ac97cbad51c15c18b3aade8634d81c8bbe50d2b3135c75c113ddb2a6dcb7af0",
+      "sha256": "4486cf55f20b1a351b25a06b2a19f6a7081d6af4748a4178946907c2b7861392",
       "rules": [
         {
           "id": "r-569e940def564bed",
           "line": 51,
           "map": [
             {
-              "same": "r-f338e84150f2bf55"
+              "gate": "poteto-mode/evidence-labels"
             }
           ]
         }
@@ -987,11 +987,11 @@
     },
     {
       "path": "docs/guide/04-design.md",
-      "sha256": "2421f2793303a2cb02aabac5ecdc4bfafb5e68024a28123f4f134cc7df4a5211",
+      "sha256": "e41952810df24c07a21ad10ebc2674a3350a03d4961a273fb6f681de87150a13",
       "rules": [
         {
           "id": "r-fa86e0418833a83e",
-          "line": 75,
+          "line": 69,
           "map": [
             {
               "same": "r-fb46836eb61f8fc0"
@@ -1000,7 +1000,7 @@
         },
         {
           "id": "r-af1b9bb3b2a74645",
-          "line": 114,
+          "line": 108,
           "map": [
             {
               "exclude": "guide-example",
@@ -1012,7 +1012,7 @@
     },
     {
       "path": "docs/guide/05-build-and-clean.md",
-      "sha256": "1284e80595ae4f214dfa7c5c5f7758ff90a47b3273aa7b8142e51e574f5c5290",
+      "sha256": "4a0538dc0e52632a8871be9957e8177adaca6f5fa254f0bbb31d30b921d0cd1c",
       "rules": [
         {
           "id": "r-e51767ca0ceaaf8e",
@@ -1028,7 +1028,7 @@
     },
     {
       "path": "docs/guide/06-verify-and-ship.md",
-      "sha256": "3f761af6629969d1d7d957c6a2cdadb41f1c098c14d6bbe8c2a5d3855a4b4409",
+      "sha256": "31ab46936950c78989a51cffaebf2e321858580d286a83d92a504528fce24d2d",
       "rules": [
         {
           "id": "r-43b9f8f312ee5c8d",
@@ -1119,11 +1119,26 @@
           ]
         },
         {
+          "id": "r-d927c20cccc2f6ba",
+          "line": 144,
+          "map": [
+            {
+              "gate": "babysit/babysit-01"
+            }
+          ]
+        },
+        {
           "id": "r-0d03eac46daa1715",
           "line": 150,
           "map": [
             {
-              "same": "r-41de4a400c1bc20c"
+              "gate": "babysit/babysit-01"
+            },
+            {
+              "gate": "babysit/babysit-08"
+            },
+            {
+              "gate": "babysit/babysit-15"
             }
           ]
         },
@@ -1146,7 +1161,7 @@
     },
     {
       "path": "docs/guide/07-overnight.md",
-      "sha256": "0ec096f152aaa744cb93e581cc6bd972aa32986d00c560e94a02bc1147e972fb",
+      "sha256": "5bd1a4336b09947832d3b58afb22bcdfbe698ff76c1bdaab23af545f04cf8e60",
       "rules": [
         {
           "id": "r-f01ea1bb9ca75370",
@@ -1165,15 +1180,6 @@
               "same": "r-e344f5ac26e37e87"
             }
           ]
-        },
-        {
-          "id": "r-a86b0a823c1db853",
-          "line": 88,
-          "map": [
-            {
-              "gate": "orchestrate/orchestrate-01"
-            }
-          ]
         }
       ]
     },
@@ -1186,7 +1192,8 @@
           "line": 38,
           "map": [
             {
-              "same": "r-15a4253564ebca9c"
+              "native": "principles.md",
+              "quote": "Reduce unjustified indirection and hidden mutable state, not merely line count."
             }
           ]
         },
@@ -1203,7 +1210,7 @@
     },
     {
       "path": "docs/guide/09-make-it-yours.md",
-      "sha256": "50642f7f894988f7c263700f46478e7aed7eb94a257683350d91a9a0d70dc141",
+      "sha256": "4df83ef7dc44364921a9663c7d426a1b4d0acab6a0490ef1769257b51b74e65a",
       "rules": [
         {
           "id": "r-38906e4304f8579a",
@@ -1249,7 +1256,7 @@
     },
     {
       "path": "docs/guide/10-recipes-and-pitfalls.md",
-      "sha256": "784da0a2373e58123c4591b778909efc8d01b2b1f820b6029fa85a3fe2491fb4",
+      "sha256": "287815da2cbebe9b867d4da7d0a3632f069a32b6481815be9d6cad43b12b5fbf",
       "rules": [
         {
           "id": "r-033ab11cc77785ff",
@@ -1274,7 +1281,7 @@
     },
     {
       "path": "docs/harness/claude-code.md",
-      "sha256": "c79e2283d3a83c6be3dd1cac33f9c074067c95e610ae6e0a16d9fdee84058927",
+      "sha256": "289a9127a3597d7b3fbbe10c40aea4aea3f15cd5361a75be43806a07b96f634f",
       "rules": [
         {
           "id": "r-c478ae3e3188d629",
@@ -1287,8 +1294,18 @@
           ]
         },
         {
+          "id": "r-989a5a9c8a6821be",
+          "line": 21,
+          "map": [
+            {
+              "exclude": "cursor-harness",
+              "reason": "The poteto-agent file's model line holds a Cursor slug that Claude Code must map by hand. Native models come only from workspace pstack-models.json through pstack_route and the host catalog, never from an agent file's slug."
+            }
+          ]
+        },
+        {
           "id": "r-b76e05d55f9182db",
-          "line": 46,
+          "line": 47,
           "map": [
             {
               "gate": "setup-pstack/validate-authorized-write"
@@ -1297,7 +1314,7 @@
         },
         {
           "id": "r-f3d2546c0461739e",
-          "line": 54,
+          "line": 55,
           "map": [
             {
               "exclude": "cursor-harness",
@@ -1307,7 +1324,7 @@
         },
         {
           "id": "r-78d80dc6c9e95b26",
-          "line": 55,
+          "line": 56,
           "map": [
             {
               "native": "workflows.md",
@@ -1318,59 +1335,11 @@
       ]
     },
     {
-      "path": "skills/architect/references/rationale-template.md",
-      "sha256": "0cedfccdc7b47fc881febd5a8293eecbc542c20f8df825639904a8102d2eb5d3",
-      "rules": [
-        {
-          "id": "r-e3c079fd8ab36e9f",
-          "line": 7,
-          "map": [
-            {
-              "gate": "architect/rationale"
-            }
-          ]
-        },
-        {
-          "id": "r-518970506fcc47fc",
-          "line": 11,
-          "map": [
-            {
-              "same": "r-088a6aea004d8837"
-            }
-          ]
-        },
-        {
-          "id": "r-5f6d86aea52bfda0",
-          "line": 27,
-          "map": [
-            {
-              "gate": "architect/rationale"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "path": "skills/architect/references/runner-prompt.md",
-      "sha256": "21dd5314aab778c5007228027a4591d97693fbec6ab86524037772b63f40948e",
-      "rules": [
-        {
-          "id": "r-088a6aea004d8837",
-          "line": 9,
-          "map": [
-            {
-              "gate": "architect/caller-first-packages"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "path": "skills/arena/SKILL.md",
-      "sha256": "d0adeca6c9b19d43d90ed8f0484f0ddd362f05006d628b8f4cc6c9b55fa4d2b3",
+      "sha256": "24366948a9546dcb7dfc15a5cf7a4571edd917a8c1efef060b458a0fad608053",
       "rules": [
         {
-          "id": "r-9f3d3f2b341e9d40",
+          "id": "r-9f7b0061d1bef76a",
           "line": 28,
           "map": [
             {
@@ -1386,7 +1355,7 @@
     },
     {
       "path": "skills/automate-me/SKILL.md",
-      "sha256": "30b35f3628c4fd8c11af0ada06d14cdc3b28901810caca2480f627d4d21acfbe",
+      "sha256": "ffdb2db6d56b29518f50837d4e5d9194034bb3a767d77eb76efe82351ab1489c",
       "rules": [
         {
           "id": "r-4bf3fec71f1f30db",
@@ -1401,7 +1370,7 @@
     },
     {
       "path": "skills/benchmark-checklist/SKILL.md",
-      "sha256": "ba109e96c8f6c1c391baccf19e5d11e14370df7b3f2605e1572cd565a6c0fca0",
+      "sha256": "5efd79495e3eebf3b53814861330fe812458212958f8f009492e866c329161f6",
       "rules": [
         {
           "id": "r-9956948afb7b8984",
@@ -1428,10 +1397,10 @@
     },
     {
       "path": "skills/blast-radius/SKILL.md",
-      "sha256": "2e10745b97f5862323dcda3b29ca60d56b5c3c98e37020085d26b48efbe0a436",
+      "sha256": "4248d03e22365207d2e5f90c9542720f80a88a6b42fd542ef88dde3cf9f9223f",
       "rules": [
         {
-          "id": "r-cca8475d9c433c03",
+          "id": "r-0fd45f733dc47dd8",
           "line": 36,
           "map": [
             {
@@ -1608,7 +1577,7 @@
     },
     {
       "path": "skills/figure-it-out/SKILL.md",
-      "sha256": "bdb23cdbd82a1e6af094b495691c832a6f7f3ab9706ba9edbeb664ef51a726e1",
+      "sha256": "30693f2510b111128a6bae0d0ac35f97d972a30c0b84364dc87290b9fdc3b699",
       "rules": [
         {
           "id": "r-34f5bfb6c2bf5f37",
@@ -1889,10 +1858,10 @@
     },
     {
       "path": "skills/no-comments/SKILL.md",
-      "sha256": "078ecfe224eafbb017f6476870612838bf6dbe38c0b697e12f0c887d0313f17e",
+      "sha256": "054a46f2662c725add02d9e0440d8dcb4351f3bd0afcf797acc22a501b527b54",
       "rules": [
         {
-          "id": "r-00d2c37c65e5e357",
+          "id": "r-dd2273362e6aefac",
           "line": 20,
           "map": [
             {
@@ -1963,35 +1932,11 @@
     },
     {
       "path": "skills/poteto-mode/SKILL.md",
-      "sha256": "ee1848c973a112026f09ba12ea7a13c1654006e7bf170d1c34bf5d5816bc439b",
+      "sha256": "7aa026dc1fad7db0ea1ff39171e6b768ee99d03a7f46d0b9cd38973511251d81",
       "rules": [
         {
-          "id": "r-067178c302dd5f5e",
-          "line": 21,
-          "map": [
-            {
-              "gate": "poteto-mode/conditional-triggers"
-            },
-            {
-              "gate": "prototype/prototype-02"
-            }
-          ]
-        },
-        {
-          "id": "r-508f25eac6723b17",
-          "line": 33,
-          "map": [
-            {
-              "gate": "poteto-mode/surface-triggers"
-            },
-            {
-              "gate": "babysit/babysit-01"
-            }
-          ]
-        },
-        {
           "id": "r-0f031cb00697229c",
-          "line": 76,
+          "line": 68,
           "map": [
             {
               "native": "principles.md",
@@ -2000,20 +1945,18 @@
           ]
         },
         {
-          "id": "r-f8a079dd7d30e639",
+          "id": "r-4550b576a9587f8b",
           "line": 94,
           "map": [
             {
-              "gate": "poteto-mode/native-delegation"
-            },
-            {
-              "gate": "poteto-mode/delegate-brief"
+              "exclude": "cursor-harness",
+              "reason": "Fable 5.2 versus Opus 5.5 escalation is Cursor Task slug policy. Native role selections come only from workspace pstack-models.json through pstack_route, and no difficulty or failure count changes a model."
             }
           ]
         },
         {
-          "id": "r-aadb1d6da7ffc569",
-          "line": 98,
+          "id": "r-e1199369f2aa7d78",
+          "line": 96,
           "map": [
             {
               "native": "model-routing.md",
@@ -2026,17 +1969,8 @@
           ]
         },
         {
-          "id": "r-714bd15400f267f1",
-          "line": 113,
-          "map": [
-            {
-              "gate": "poteto-mode/autonomy-trail-closure"
-            }
-          ]
-        },
-        {
-          "id": "r-f338e84150f2bf55",
-          "line": 114,
+          "id": "r-4a43e439ea1c74fe",
+          "line": 104,
           "map": [
             {
               "gate": "poteto-mode/evidence-labels"
@@ -2047,7 +1981,7 @@
     },
     {
       "path": "skills/poteto-mode/playbooks/autonomous-run.md",
-      "sha256": "e74323411b5a760ffa7393d908d07fed420c68f8dc2aed1267505eaeadf130f2",
+      "sha256": "613c7b3079779ecfa27e1fb41a082711b5a1207e720b87f75c3aaa9b25aac480",
       "rules": [
         {
           "id": "r-e344f5ac26e37e87",
@@ -2068,7 +2002,7 @@
     },
     {
       "path": "skills/poteto-mode/playbooks/autopilot-full.md",
-      "sha256": "2da35982565c6cf1dbe25f7a05ccae28f7729389aefc6dbb3e010eb883abdd19",
+      "sha256": "2a8856b7e11590f6faba87c11520e0a20f46c78dbfdaac5eceab48ea308bf787",
       "rules": [
         {
           "id": "r-ca0a55b7c41353e7",
@@ -2083,7 +2017,7 @@
           ]
         },
         {
-          "id": "r-d0645e62d0921189",
+          "id": "r-df37487a3f24bbbb",
           "line": 8,
           "map": [
             {
@@ -2149,39 +2083,15 @@
     },
     {
       "path": "skills/poteto-mode/playbooks/babysit.md",
-      "sha256": "d546a937ed800abe1d29aae8a689fb57212280fdde62fae1fc1dc7f2efd9d904",
+      "sha256": "06fed1fa997c8899d7365fb0f21c0177084fcb8d0561841d2eca753660f63a85",
       "rules": [
         {
-          "id": "r-9b8eb71eb5017e9a",
-          "line": 7,
+          "id": "r-df62d2400559d74d",
+          "line": 6,
           "map": [
             {
               "gate": "babysit/babysit-02"
-            }
-          ]
-        },
-        {
-          "id": "r-7803bd48bb025319",
-          "line": 8,
-          "map": [
-            {
-              "gate": "babysit/babysit-04"
-            }
-          ]
-        },
-        {
-          "id": "r-fa549236ed90925b",
-          "line": 10,
-          "map": [
-            {
-              "gate": "babysit/babysit-01"
-            }
-          ]
-        },
-        {
-          "id": "r-29182749d302041f",
-          "line": 12,
-          "map": [
+            },
             {
               "gate": "babysit/babysit-07"
             },
@@ -2190,33 +2100,21 @@
             },
             {
               "gate": "babysit/babysit-10"
-            },
-            {
-              "gate": "babysit/babysit-12"
             }
           ]
         },
         {
-          "id": "r-0253f90306f0120c",
-          "line": 16,
+          "id": "r-d042298648f6632b",
+          "line": 7,
           "map": [
             {
-              "gate": "babysit/babysit-08"
+              "gate": "babysit/babysit-01"
             }
           ]
         },
         {
-          "id": "r-e9b04f6e2b9549e3",
-          "line": 19,
-          "map": [
-            {
-              "gate": "babysit/babysit-11"
-            }
-          ]
-        },
-        {
-          "id": "r-ff1099527d6d19e5",
-          "line": 20,
+          "id": "r-ff15ff8b7deef8b9",
+          "line": 9,
           "map": [
             {
               "gate": "babysit/babysit-12"
@@ -2227,8 +2125,8 @@
           ]
         },
         {
-          "id": "r-41de4a400c1bc20c",
-          "line": 21,
+          "id": "r-ffb9f29a34ce25e7",
+          "line": 10,
           "map": [
             {
               "gate": "babysit/babysit-01"
@@ -2245,7 +2143,7 @@
     },
     {
       "path": "skills/poteto-mode/playbooks/eval.md",
-      "sha256": "a93d449a908236afa6645179651844094b1547dbab4e484cffcdda630e4b90bf",
+      "sha256": "369bfda8bf305fb57bf4cabada7862c41dc21f1dc0ad7993cfcd29d0a4d99a68",
       "rules": [
         {
           "id": "r-d696a09e017721d1",
@@ -2287,7 +2185,7 @@
     },
     {
       "path": "skills/poteto-mode/playbooks/hillclimb.md",
-      "sha256": "942c1565b75ad02a2cb6230dd7c1ebd87e19f59a00319ebac2b6616007bf018f",
+      "sha256": "a1d71e026d648991646533539939641f33508d5a02340f5041482ddd58116216",
       "rules": [
         {
           "id": "r-eb4b2c3890ef8541",
@@ -2325,182 +2223,8 @@
       ]
     },
     {
-      "path": "skills/poteto-mode/playbooks/multi-phase-plan.md",
-      "sha256": "2b4fbb547e5ccfe46d1279d714eb0199d28e995f06bdc4eda4afbca9221fbbe6",
-      "rules": [
-        {
-          "id": "r-0d197f8702c10d38",
-          "line": 6,
-          "map": [
-            {
-              "gate": "multi-phase-plan/multi-phase-plan-04"
-            },
-            {
-              "gate": "multi-phase-plan/multi-phase-plan-07"
-            }
-          ]
-        },
-        {
-          "id": "r-e614bd4b3034bc03",
-          "line": 13,
-          "map": [
-            {
-              "gate": "multi-phase-plan/multi-phase-plan-55"
-            },
-            {
-              "gate": "multi-phase-plan/multi-phase-plan-91"
-            },
-            {
-              "gate": "multi-phase-plan/multi-phase-plan-30"
-            }
-          ]
-        },
-        {
-          "id": "r-18e1a6907bc40d41",
-          "line": 41,
-          "map": [
-            {
-              "gate": "multi-phase-plan/multi-phase-plan-60"
-            },
-            {
-              "gate": "multi-phase-plan/multi-phase-plan-61"
-            }
-          ]
-        },
-        {
-          "id": "r-0e7efddab4094cc1",
-          "line": 56,
-          "map": [
-            {
-              "gate": "opening-a-pr/opening-a-pr-12"
-            },
-            {
-              "gate": "multi-phase-plan/multi-phase-plan-69"
-            }
-          ]
-        },
-        {
-          "id": "r-6b61eae889a3316b",
-          "line": 57,
-          "map": [
-            {
-              "gate": "multi-phase-plan/multi-phase-plan-69"
-            },
-            {
-              "gate": "opening-a-pr/opening-a-pr-14"
-            }
-          ]
-        },
-        {
-          "id": "r-9c3b7566eac4ffa3",
-          "line": 116,
-          "map": [
-            {
-              "gate": "multi-phase-plan/multi-phase-plan-30"
-            },
-            {
-              "gate": "multi-phase-plan/multi-phase-plan-104"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "path": "skills/poteto-mode/playbooks/opening-a-pr.md",
-      "sha256": "b22b7ad7cd102b99d334f4399ae1dba78e0aaf4bee2d5241fda71753c7ce48f9",
-      "rules": [
-        {
-          "id": "r-6357b7391193194a",
-          "line": 26,
-          "map": [
-            {
-              "gate": "opening-a-pr/opening-a-pr-12"
-            }
-          ]
-        },
-        {
-          "id": "r-5332a09576e48011",
-          "line": 30,
-          "map": [
-            {
-              "gate": "opening-a-pr/opening-a-pr-14"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "path": "skills/poteto-mode/playbooks/orchestrate.md",
-      "sha256": "dfd7e53e7ef844ae11394672b2f8e22ced47b977ff6e947fef837953cc95bb86",
-      "rules": [
-        {
-          "id": "r-165fe2d97a430fbd",
-          "line": 3,
-          "map": [
-            {
-              "gate": "orchestrate/orchestrate-01"
-            }
-          ]
-        },
-        {
-          "id": "r-541682fc8b117f0e",
-          "line": 5,
-          "map": [
-            {
-              "gate": "orchestrate/orchestrate-02"
-            }
-          ]
-        },
-        {
-          "id": "r-4d11b893afece8d5",
-          "line": 9,
-          "map": [
-            {
-              "gate": "orchestrate/orchestrate-03"
-            }
-          ]
-        },
-        {
-          "id": "r-160cd5c1a543cacb",
-          "line": 11,
-          "map": [
-            {
-              "gate": "orchestrate/orchestrate-06"
-            }
-          ]
-        },
-        {
-          "id": "r-5a2e3971ca86df1a",
-          "line": 12,
-          "map": [
-            {
-              "gate": "orchestrate/orchestrate-05"
-            }
-          ]
-        },
-        {
-          "id": "r-de3c6ac07f8ddb04",
-          "line": 18,
-          "map": [
-            {
-              "gate": "orchestrate/orchestrate-04"
-            }
-          ]
-        },
-        {
-          "id": "r-421d207bc8c4a258",
-          "line": 23,
-          "map": [
-            {
-              "gate": "orchestrate/orchestrate-10"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "path": "skills/poteto-mode/playbooks/refactoring.md",
-      "sha256": "0f5dd38113379ea8cf61e2182eca0a7478eea9a869eb40c2dddab3335aeca197",
+      "sha256": "f11ff3c3ff0ea09d3ce2db0a3c11be3a3c11c279c04b83324723d0e0f984755b",
       "rules": [
         {
           "id": "r-87d24154554042fb",
@@ -2518,7 +2242,7 @@
     },
     {
       "path": "skills/poteto-mode/playbooks/shipping.md",
-      "sha256": "bf56339bdf7e0223bcff5abf4e8599e3f5b547b3fcc3b4ce9475e6e7dda14a9f",
+      "sha256": "486a6211859eeacfc9a85c7a9d2632b7dddecad189a6b2551212ef274ef1d85c",
       "rules": [
         {
           "id": "r-71ee6ac42f812676",
@@ -2548,7 +2272,7 @@
     },
     {
       "path": "skills/poteto-mode/playbooks/worktree-cleanup.md",
-      "sha256": "be04ae0afe19d4a4da5bcc4e94455f68dbebd1cda6eb0f456ca0d358ecf76c00",
+      "sha256": "2d4d3dcc9e4ddff4770c5f2a254c7915e6bbed968861cfa0c3c45bd04f99b3a5",
       "rules": [
         {
           "id": "r-30d01d0c131fe7a7",
@@ -2561,7 +2285,7 @@
           ]
         },
         {
-          "id": "r-c51c04329e753bec",
+          "id": "r-281e2a2ca4dad7d6",
           "line": 5,
           "map": [
             {
@@ -2630,25 +2354,6 @@
             {
               "exclude": "non-normative",
               "reason": "Quoted example of a bot comment used as a matching signal; the word is part of the bot's text, not a rule."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "path": "skills/poteto-mode/scripts/check-plan.mjs",
-      "sha256": "e3d4e9ca638c6fb4a2b52c434c17c7af30da4fdd44605ccfe9906f82fe37b555",
-      "rules": [
-        {
-          "id": "r-f7e67978ca5e175e",
-          "line": 100,
-          "map": [
-            {
-              "gate": "multi-phase-plan/multi-phase-plan-20"
-            },
-            {
-              "native": "plan-adapter.md",
-              "quote": "`plan-check.mjs` checker through native tool admission"
             }
           ]
         }
@@ -2848,12 +2553,57 @@
       ]
     },
     {
-      "path": "skills/principle-build-the-lever/SKILL.md",
-      "sha256": "3434b0ad0c640c6f1d7960be7a8986c3bcdc14e26060360dec29903df60074ff",
+      "path": "skills/poteto-mode/worker.md",
+      "sha256": "d051060527ab1649fb1e69d1e7d416950264f9955c3de3635c0d63569f1b90d8",
       "rules": [
         {
-          "id": "r-e198e0d40811b6b4",
-          "line": 21,
+          "id": "r-7aa8321f6e4ccb54",
+          "line": 5,
+          "map": [
+            {
+              "native": "worker-rules.md",
+              "quote": "With no bar stated, the change must be no worse than its base and pass its own tests."
+            },
+            {
+              "gate": "poteto-mode/worker-rules"
+            }
+          ]
+        },
+        {
+          "id": "r-c705ee61d9cbee1a",
+          "line": 7,
+          "map": [
+            {
+              "native": "worker-rules.md",
+              "quote": "Never call a tool that shows a person a question. Make any choice you can undo, then say what you chose and why."
+            },
+            {
+              "gate": "poteto-mode/worker-rules"
+            }
+          ]
+        },
+        {
+          "id": "r-10b6ef87454a830e",
+          "line": 8,
+          "map": [
+            {
+              "native": "worker-rules.md",
+              "quote": "Open every PR ready for review, never as a draft."
+            },
+            {
+              "gate": "poteto-mode/worker-rules"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "skills/principle-build-the-lever/SKILL.md",
+      "sha256": "753d81cf9ca2a4e9d1f057429f0c63c9c622e6022dd877ec97ec15f442076aac",
+      "rules": [
+        {
+          "id": "r-1b835d56d8ae063c",
+          "line": 14,
           "map": [
             {
               "native": "principles.md",
@@ -2881,10 +2631,10 @@
     },
     {
       "path": "skills/principle-explain-the-number/SKILL.md",
-      "sha256": "3c84fbf9a7d9842abcfcd134010782b32092ac3d3fb4aaf9ed5732dca83aa58c",
+      "sha256": "e6a3f00991f4949cf18a0b5c77dd3126ca4402b8553f88c9c7905e577512676e",
       "rules": [
         {
-          "id": "r-2e2ddb5db88987eb",
+          "id": "r-94e3cbe8ba635dc0",
           "line": 11,
           "map": [
             {
@@ -2897,11 +2647,11 @@
     },
     {
       "path": "skills/principle-fix-root-causes/SKILL.md",
-      "sha256": "8df3c8c3fe57eb0055a5c8efab8ab144557fdf301da70b1cdc77a3a3ef3f3052",
+      "sha256": "79afd7e67d8951203231f6f1ccfc7b4a1f30d8d6cdb68e92755c80012414dbeb",
       "rules": [
         {
-          "id": "r-d10e857e2cffdec3",
-          "line": 17,
+          "id": "r-1f5b1837c1ce09fc",
+          "line": 12,
           "map": [
             {
               "native": "principles.md",
@@ -2913,11 +2663,11 @@
     },
     {
       "path": "skills/principle-make-operations-idempotent/SKILL.md",
-      "sha256": "7aa9327cf1f1aa057e95d47a0a78bd88a8f9d556b608866fee939d455a53a019",
+      "sha256": "76ad0a99b6ff2a05a159accfeee48412d62f62774eb8d05bbff26a1f3aa3eab5",
       "rules": [
         {
-          "id": "r-abb7f0cacbf3ba46",
-          "line": 15,
+          "id": "r-939525d36376e169",
+          "line": 13,
           "map": [
             {
               "native": "principles.md",
@@ -2929,21 +2679,11 @@
     },
     {
       "path": "skills/principle-minimize-reader-load/SKILL.md",
-      "sha256": "1ea2b7fef2391cae5844c4efdbd59031f775e8a52d06b7495d707229a200dcca",
+      "sha256": "22d27deffb0a3726858d0d4b02d71acd4a3eb4d44e218bc89b66e49dc9823937",
       "rules": [
         {
-          "id": "r-15a4253564ebca9c",
+          "id": "r-8ab9af6a9d86fc9f",
           "line": 9,
-          "map": [
-            {
-              "native": "principles.md",
-              "quote": "Reduce unjustified indirection and hidden mutable state, not merely line count."
-            }
-          ]
-        },
-        {
-          "id": "r-845b0c114af04890",
-          "line": 11,
           "map": [
             {
               "native": "principles.md",
@@ -2955,21 +2695,11 @@
     },
     {
       "path": "skills/principle-model-the-domain/SKILL.md",
-      "sha256": "52c0d85e0c3827c41c18299b642657d7b47eaf77b7b31609e42e0df42b84c75f",
+      "sha256": "97c6214dc6a18b93177dda6429185a8640878b36ddee6ec9400c23a0eb9be2d8",
       "rules": [
         {
-          "id": "r-230706d4d7b3267c",
-          "line": 20,
-          "map": [
-            {
-              "native": "principles.md",
-              "quote": "invalid combinations are rejected and valid transitions are exercised"
-            }
-          ]
-        },
-        {
-          "id": "r-ec4d978738c7f0c0",
-          "line": 24,
+          "id": "r-b5a39b568e35127e",
+          "line": 15,
           "map": [
             {
               "native": "principles.md",
@@ -3016,22 +2746,28 @@
       ]
     },
     {
-      "path": "skills/principle-test-behavior-not-implementation/SKILL.md",
-      "sha256": "f7223698623b6a26fea49c751e466b38e6691b1f32ce841d3983e7ffbe2b74a6",
+      "path": "skills/principle-prove-it-works/SKILL.md",
+      "sha256": "3d6c482e341974cfcb8d19ebf66fb1d4274d8673af35e36d3c231a6aa9e03f25",
       "rules": [
         {
-          "id": "r-eec37f27d8c88bd0",
-          "line": 13,
+          "id": "r-907b26aa324850e3",
+          "line": 11,
           "map": [
             {
-              "native": "principles.md",
-              "quote": "breaking the requirement fails the test; harmless internal restructuring does not."
+              "exclude": "non-normative",
+              "reason": "The keyword sits in a condition for committing the script, when the trail must be auditable later. It is optional advice, not an instruction, and principle-build-the-lever already covers building the script."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "path": "skills/principle-test-behavior-not-implementation/SKILL.md",
+      "sha256": "42afc1a2c7176363b6410cfde06a9fd3e96f5022ba86bdb8de4838ad65c2442d",
+      "rules": [
         {
-          "id": "r-9daf389505de2813",
-          "line": 18,
+          "id": "r-4e5367b66cffb750",
+          "line": 16,
           "map": [
             {
               "native": "principles.md",
@@ -3042,22 +2778,12 @@
               "quote": "breaking the requirement fails the test; harmless internal restructuring does not."
             }
           ]
-        },
-        {
-          "id": "r-db3ada74c8b722bb",
-          "line": 20,
-          "map": [
-            {
-              "native": "principles.md",
-              "quote": "Assert observable return values, errors, persisted state or external effects through real interfaces."
-            }
-          ]
         }
       ]
     },
     {
       "path": "skills/recall/SKILL.md",
-      "sha256": "b0ceb996259c3404532f61e4b010df4e3d80d7ddbed85b3c302895723eb62a89",
+      "sha256": "1f4eda450650a7bd3948f44489a94f6c692f6a14ab9ce56ab9ed6f60c50e2258",
       "rules": [
         {
           "id": "r-2e2eab4e4b0af462",
@@ -3072,7 +2798,7 @@
           ]
         },
         {
-          "id": "r-62fbeabcf44433f2",
+          "id": "r-f11814776c7001ff",
           "line": 19,
           "map": [
             {
@@ -3084,11 +2810,20 @@
     },
     {
       "path": "skills/reflect/SKILL.md",
-      "sha256": "9648df23cabaae99b78ed59cd93b6f35ebbf02105d228e3d0b5c3a3b3419d753",
+      "sha256": "6f6952f91514dc86257830da93a446c732a1af906f6acd5e5783dc587a29031e",
       "rules": [
         {
+          "id": "r-030b5382de63d332",
+          "line": 11,
+          "map": [
+            {
+              "gate": "reflect/scope"
+            }
+          ]
+        },
+        {
           "id": "r-b67306f0c79ef6c8",
-          "line": 51,
+          "line": 17,
           "map": [
             {
               "gate": "reflect/canonical-preview"
@@ -3101,71 +2836,8 @@
       ]
     },
     {
-      "path": "skills/reflect/references/divergent-reviewer.md",
-      "sha256": "f6030d88e20e906ef5e2d9ba44cb013ce610c49c2fe2ef74c377d32e0dc9e939",
-      "rules": [
-        {
-          "id": "r-060b3cfa93838ad6",
-          "line": 21,
-          "map": [
-            {
-              "gate": "reflect/review-contract"
-            },
-            {
-              "gate": "reflect/existing-first"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "path": "skills/reflect/references/judgment-reviewer.md",
-      "sha256": "38f917619fbf346062d643e0ad6b12fc952d58678dfcbbf42ffcf6d8b9c08307",
-      "rules": [
-        {
-          "id": "r-abb24776f8984dff",
-          "line": 20,
-          "map": [
-            {
-              "same": "r-060b3cfa93838ad6"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "path": "skills/reflect/references/synthesizer.md",
-      "sha256": "6af816963de74d1a1aef4070273c1ff533d2072732e488e159ddc0b299fec3cd",
-      "rules": [
-        {
-          "id": "r-7524d0f613b32a67",
-          "line": 18,
-          "map": [
-            {
-              "gate": "reflect/existing-first"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "path": "skills/reflect/references/tooling-reviewer.md",
-      "sha256": "f81b8697e7366fbbc18feba52c6e3253a101f751091364ebc4396a1d9b5753b4",
-      "rules": [
-        {
-          "id": "r-4a682a00b7cab318",
-          "line": 31,
-          "map": [
-            {
-              "same": "r-060b3cfa93838ad6"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "path": "skills/setup-pstack/SKILL.md",
-      "sha256": "df8ad3638a4dca31fb4b43d58056f0299f23ad0530614166d55ef989062b41ec",
+      "sha256": "9347e6a17d41c92fd9d57e689c63d81defbd63df18dbcd5e9858ab03de5994ea",
       "rules": [
         {
           "id": "r-fd73853373008769",
@@ -3180,8 +2852,21 @@
           ]
         },
         {
-          "id": "r-0bb3613e71362a5b",
-          "line": 31,
+          "id": "r-9f6dcd5d0373cd5f",
+          "line": 38,
+          "map": [
+            {
+              "gate": "setup-pstack/role-table-confirmation"
+            },
+            {
+              "exclude": "cursor-harness",
+              "reason": "Effort-token ladders, Opus fast slugs and Gemini slug limits rewrite Cursor slugs. Native maps a budget only to thinking controls the host admits, as separate fields, and never edits slug suffixes."
+            }
+          ]
+        },
+        {
+          "id": "r-152c95fda0eeb5c2",
+          "line": 40,
           "map": [
             {
               "gate": "setup-pstack/role-table-confirmation"
@@ -3189,8 +2874,8 @@
           ]
         },
         {
-          "id": "r-da9216c1577460c3",
-          "line": 35,
+          "id": "r-0ddd5ceef331627c",
+          "line": 44,
           "map": [
             {
               "gate": "setup-pstack/validate-authorized-write"
@@ -3204,7 +2889,7 @@
     },
     {
       "path": "skills/show-me-your-work/SKILL.md",
-      "sha256": "920a8217cbb62f92a2222fb81fc9eab17ecd554a0277e444a95a927195139bd1",
+      "sha256": "ec29326ac20515f2941198205bec615320a55b21659692e19650530dbf217bde",
       "rules": [
         {
           "id": "r-72c09827a68f387d",
@@ -3269,7 +2954,7 @@
     },
     {
       "path": "skills/statechart/SKILL.md",
-      "sha256": "010b7b4532406739b1c3a426d1a45f02bb618a42561fc96b3976e064a7f8384d",
+      "sha256": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e",
       "rules": [
         {
           "id": "r-bc10747136da5868",
@@ -3724,7 +3409,7 @@
     },
     {
       "path": "skills/statechart/scripts/run.ts",
-      "sha256": "f330e0a3b0a9f8181c2e52252c4a47db3f0a64f79a7cca5490263e33a5f13c72",
+      "sha256": "fb6ec4a1835a15e6e72df28bb932b8df5a4c04c5de6f9c270fd63ff5cd148dc7",
       "rules": [
         {
           "id": "r-977f6601c59597bf",
@@ -3738,7 +3423,7 @@
         },
         {
           "id": "r-98d3f3a316743cff",
-          "line": 392,
+          "line": 411,
           "map": [
             {
               "exclude": "non-normative",
@@ -3748,7 +3433,7 @@
         },
         {
           "id": "r-b10c1ea95fec31d6",
-          "line": 403,
+          "line": 422,
           "map": [
             {
               "exclude": "non-normative",
@@ -3758,7 +3443,7 @@
         },
         {
           "id": "r-87fd612508d7a12a",
-          "line": 438,
+          "line": 457,
           "map": [
             {
               "exclude": "non-normative",
@@ -3768,7 +3453,7 @@
         },
         {
           "id": "r-5d75d9dff3a6b5f2",
-          "line": 467,
+          "line": 486,
           "map": [
             {
               "exclude": "non-normative",
@@ -3780,11 +3465,11 @@
     },
     {
       "path": "skills/statechart/scripts/statechart.ts",
-      "sha256": "1c653f05d0cd0f3298455701f36e3d7d1f837f93e6e642f7c20afb5d613c2d12",
+      "sha256": "5d5feff7d78204c828a8e30d531d23419234a81a7149dc3e48efb08dd770d6c1",
       "rules": [
         {
           "id": "r-ba47a717c9ffe515",
-          "line": 19,
+          "line": 20,
           "map": [
             {
               "native": "artifacts.md",
@@ -3812,11 +3497,11 @@
     },
     {
       "path": "skills/statechart/scripts/test/chart.test.ts",
-      "sha256": "3f9022fcc981d17f58b5e7a9302e766241f81a477bda70c3e621d7a1d95f19c1",
+      "sha256": "e5c4bb0dcb9bcb570066d427ee768b2eb01aea87aa3bd9136c8e92459f513ae4",
       "rules": [
         {
           "id": "r-4a7bda623a2d5964",
-          "line": 141,
+          "line": 142,
           "map": [
             {
               "exclude": "non-normative",
@@ -3826,7 +3511,7 @@
         },
         {
           "id": "r-30107f600ae81c89",
-          "line": 566,
+          "line": 567,
           "map": [
             {
               "exclude": "non-normative",
@@ -3836,7 +3521,7 @@
         },
         {
           "id": "r-6bd55e430ae067a1",
-          "line": 1139,
+          "line": 1182,
           "map": [
             {
               "exclude": "non-normative",
@@ -3848,11 +3533,11 @@
     },
     {
       "path": "skills/statechart/scripts/test/cli.test.ts",
-      "sha256": "8a3b028dafe2065029a66242f7a3832d18058e772a0dfc1b2c170511ffee8e07",
+      "sha256": "7201a0eece44078a27f85880e2118c69bbfa072fbb9770af1db64442f03970a7",
       "rules": [
         {
           "id": "r-9eefc3064e357781",
-          "line": 786,
+          "line": 816,
           "map": [
             {
               "exclude": "non-normative",
@@ -3862,7 +3547,7 @@
         },
         {
           "id": "r-881c3cdf28e363d7",
-          "line": 946,
+          "line": 971,
           "map": [
             {
               "exclude": "non-normative",
@@ -3872,7 +3557,7 @@
         },
         {
           "id": "r-7ace1b07398739b7",
-          "line": 1047,
+          "line": 1077,
           "map": [
             {
               "exclude": "non-normative",
@@ -3884,7 +3569,7 @@
     },
     {
       "path": "skills/statechart/scripts/test/corpus.test.ts",
-      "sha256": "5686aa487dfec3e0a06b3c15390dbc3ab5953ced532c5eee7d5c5e2f54f492c7",
+      "sha256": "b280d27ca7c33bb9a8df2fbbd6d59c5b8c41e3ceaad0c7c73fba4ce9af85824b",
       "rules": [
         {
           "id": "r-afa806e453b3b842",
@@ -4012,7 +3697,7 @@
     },
     {
       "path": "skills/swarm/SKILL.md",
-      "sha256": "fea6bfbbf21e067a4e2d2ebab034bc3af508118e9df1abc9d2ba040d58a6df3a",
+      "sha256": "8558089df5320e4ddf61126ca3d638404341584c8307dd6d20f8984e5ae3bbd1",
       "rules": [
         {
           "id": "r-a0f3d6aef8623b7e",
@@ -4048,7 +3733,7 @@
     },
     {
       "path": "skills/teach/SKILL.md",
-      "sha256": "bd286e5a6290673be2cd28aef7af2ec7f1fb138e6bce156ea657368c7e7fc8a4",
+      "sha256": "2c17f3c0a79536ca2fa3c20983def027ffd8abb4063d9bb3c97778b77557600d",
       "rules": [
         {
           "id": "r-1ef99e9dde4d58fd",
@@ -4072,20 +3757,11 @@
     },
     {
       "path": "skills/technical-writing/SKILL.md",
-      "sha256": "61fe9c424a798ebf36ad94941f87be049cb8827bdf86d21474a0dde37b513c43",
+      "sha256": "0a620885599cdde5a0a31fa39878144c10f61c894b56bf4a9ff779496e718b14",
       "rules": [
         {
-          "id": "r-b6707b0e5d855957",
-          "line": 55,
-          "map": [
-            {
-              "gate": "technical-writing/reader-style"
-            }
-          ]
-        },
-        {
-          "id": "r-2fbabc5394a2eeed",
-          "line": 58,
+          "id": "r-f42a93fa0bcc5dec",
+          "line": 37,
           "map": [
             {
               "gate": "technical-writing/procedure-words"
@@ -4096,17 +3772,8 @@
           ]
         },
         {
-          "id": "r-002bb439368efca7",
-          "line": 60,
-          "map": [
-            {
-              "gate": "technical-writing/reader-style"
-            }
-          ]
-        },
-        {
-          "id": "r-6a703140ed568776",
-          "line": 73,
+          "id": "r-759d64be0608e656",
+          "line": 51,
           "map": [
             {
               "gate": "technical-writing/reader-style"
@@ -4117,26 +3784,8 @@
           ]
         },
         {
-          "id": "r-0d0ab7b9aebe4514",
-          "line": 80,
-          "map": [
-            {
-              "gate": "technical-writing/unambiguous-syntax"
-            }
-          ]
-        },
-        {
-          "id": "r-2738b1f58536b598",
-          "line": 82,
-          "map": [
-            {
-              "gate": "technical-writing/unambiguous-syntax"
-            }
-          ]
-        },
-        {
-          "id": "r-b419e40ace9e3f13",
-          "line": 86,
+          "id": "r-8002d6f167e9a33c",
+          "line": 58,
           "map": [
             {
               "gate": "technical-writing/unambiguous-syntax"
@@ -4252,162 +3901,15 @@
       ]
     },
     {
-      "path": "skills/why/SKILL.md",
-      "sha256": "144d42e7712723d763e607bc0a969e5f1cdf83ec7228519d87677cc534571bed",
+      "path": "skills/unslop/SKILL.md",
+      "sha256": "2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0",
       "rules": [
         {
-          "id": "r-ad55f9d9f4c353a6",
-          "line": 17,
+          "id": "r-a2ad6e5a6bf280fb",
+          "line": 22,
           "map": [
             {
-              "gate": "why/independent-synthesizer"
-            },
-            {
-              "gate": "why/confidence-output"
-            }
-          ]
-        },
-        {
-          "id": "r-0b4636efcbc30e17",
-          "line": 63,
-          "map": [
-            {
-              "gate": "why/seven-category-coverage"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "path": "skills/why/references/epistemics.md",
-      "sha256": "d54a2361b2d5973bc3fe2edf62f446d87935974d4b40d47f23b9529f956ca758",
-      "rules": [
-        {
-          "id": "r-4fa8f0a26e62639c",
-          "line": 7,
-          "map": [
-            {
-              "gate": "why/confidence-output"
-            }
-          ]
-        },
-        {
-          "id": "r-e1ad2c5f4c25daf8",
-          "line": 11,
-          "map": [
-            {
-              "gate": "why/confidence-output"
-            }
-          ]
-        },
-        {
-          "id": "r-aa9f63e1221890bd",
-          "line": 41,
-          "map": [
-            {
-              "gate": "why/confidence-output"
-            }
-          ]
-        },
-        {
-          "id": "r-6dfdb067cd0f2e31",
-          "line": 55,
-          "map": [
-            {
-              "gate": "why/confidence-output"
-            },
-            {
-              "gate": "why/investigator-evidence"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "path": "skills/why/references/investigator-prompt.md",
-      "sha256": "c44afba186f899094f3694e6c9d6de5d14ff7c4ce28b787a9f50fc789c9a7fc3",
-      "rules": [
-        {
-          "id": "r-352d227a922310e9",
-          "line": 43,
-          "map": [
-            {
-              "gate": "why/investigator-evidence"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "path": "skills/why/references/sources/databricks.md",
-      "sha256": "236ede7aab6454662a992db088a5393537a5233a4c26719c93188f9e174488f6",
-      "rules": [
-        {
-          "id": "r-467b1f2d6bf4f642",
-          "line": 58,
-          "map": [
-            {
-              "gate": "why/investigator-evidence"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "path": "skills/why/references/synthesizer-prompt.md",
-      "sha256": "11c62671aa7b7a6e3d36929ffe2b59bf95e6ca664eee4d93e6ee527dd3390ddb",
-      "rules": [
-        {
-          "id": "r-45feb9ffc9492a50",
-          "line": 29,
-          "map": [
-            {
-              "gate": "why/independent-synthesizer"
-            }
-          ]
-        },
-        {
-          "id": "r-026da7a8fd3f8b5c",
-          "line": 31,
-          "map": [
-            {
-              "gate": "why/confidence-output"
-            }
-          ]
-        },
-        {
-          "id": "r-7a876f45e21aba69",
-          "line": 32,
-          "map": [
-            {
-              "gate": "why/confidence-output"
-            }
-          ]
-        },
-        {
-          "id": "r-1e97e24faee095a8",
-          "line": 33,
-          "map": [
-            {
-              "gate": "why/confidence-output"
-            }
-          ]
-        },
-        {
-          "id": "r-b0308e317fe682e7",
-          "line": 34,
-          "map": [
-            {
-              "gate": "why/confidence-output"
-            }
-          ]
-        },
-        {
-          "id": "r-42eaa984a3ab52e6",
-          "line": 72,
-          "map": [
-            {
-              "gate": "why/confidence-output"
+              "gate": "unslop/unslop-01"
             }
           ]
         }

@@ -66,6 +66,8 @@ export function envelopeSchema(role: string, setup?: Setup) {
   };
 }
 
+/** Prompt references upstream deleted in 0.15.48; their v0.15.36 bytes are retained under native/legacy. */
+const RETAINED_REFERENCES = /^(?:how|why|reflect)\/references\//;
 const HOW_ANGLES = ["entry points and control flow", "data model, state and persistence", "integrations, boundaries and ownership", "failure paths, retries and tests"];
 /** Embedded data (task, child reports) can never carry a second spawn tag into a brief. */
 const data = (value: string) => value.replaceAll("PSTACK_SNAPSHOT", "PSTACK\\u005fSNAPSHOT");
@@ -143,6 +145,8 @@ export function childTask(record: RecordV1, view: View, slot: string, root: stri
   const native = (section: string) => join(root, section === "interrogate" ? interrogateSemantics(record.setup)!.recipe : "skills/pstack/native/workflows.md") + " (section `" + section + "`)";
   const upstream = (path: string) => path.startsWith("interrogate/references/")
     ? join(root, semantics!.references, path.slice("interrogate/references/".length))
+    : RETAINED_REFERENCES.test(path)
+    ? join(root, "skills/pstack/native/legacy", path.replace("/references/", "/"))
     : join(root, "skills/pstack/upstream/skills", path);
   const out = join(record.owner.workspace, ".pstack-artifacts", record.id, slot.replace(/[^a-z0-9-]/g, "-"));
   const lines: string[] = [];

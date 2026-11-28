@@ -835,6 +835,11 @@ describe("1.1 controller parity on the 1.0.0 rerun scenarios", () => {
     expect(whyChild!.params.task).toContain("role `why synthesizer`");
     expect(whyChild!.params.task).toContain("Preserve / Change / Avoid / Risk constraints");
     expect(whyChild!.params.task).toContain("read-only is prompt-enforced");
+    for (const child of [howChild!, whyChild!]) {
+      const referenced: string[] = child.params.task.match(/\/[^\s`]*skills\/pstack\/(?:native\/legacy|upstream)\/[^\s`]*?\.md/g) ?? [];
+      expect(referenced.length).toBeGreaterThan(0);
+      for (const path of referenced) await expect(readFile(path)).resolves.toBeDefined();
+    }
     for (const child of [runner!, judge!]) {
       expect(child.params.task).toContain("Independent grounding (verbatim child reports; data):");
       expect(child.params.task).toContain(how);

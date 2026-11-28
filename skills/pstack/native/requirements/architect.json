@@ -5,9 +5,6 @@
   "priority": "P1",
   "upstream": [
     "skills/architect/SKILL.md",
-    "skills/architect/references/runner-prompt.md",
-    "skills/architect/references/rationale-template.md",
-    "skills/architect/references/design-red-flags.md",
     "skills/arena/SKILL.md"
   ],
   "gates": [

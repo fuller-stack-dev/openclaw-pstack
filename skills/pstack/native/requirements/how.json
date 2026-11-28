@@ -4,9 +4,7 @@
   "document": "workflows.md",
   "priority": "P2",
   "upstream": [
-    "skills/how/SKILL.md",
-    "skills/how/references/explorer-prompt.md",
-    "skills/how/references/explainer-prompt.md"
+    "skills/how/SKILL.md"
   ],
   "gates": [
     {
@@ -15,11 +13,11 @@
     },
     {
       "id": "explorer-wave",
-      "text": "For the complex path, resolve `how explorer` with pstack_route and launch the 2–4 independent read-only explorers concurrently through native sessions_spawn with emitted arguments and disjoint angles. Adapt the pinned source-only [explorer brief](../upstream/skills/how/references/explorer-prompt.md): original question, assigned angle, Components Found (types/services, paths and purpose), Flow (calls and data), Files Read, Boundaries, Non-Obvious Things and Open Questions. Trace real entry points, owners, callers and failure paths within the slice; do not edit code or hide gaps. Collect EVERY required explorer through its accepted native completion path before explanation."
+      "text": "For the complex path, resolve `how explorer` with pstack_route and launch the 2–4 independent read-only explorers concurrently through native sessions_spawn with emitted arguments and disjoint angles. Adapt the retained source-only [explorer brief](legacy/how/explorer-prompt.md): original question, assigned angle, Components Found (types/services, paths and purpose), Flow (calls and data), Files Read, Boundaries, Non-Obvious Things and Open Questions. Trace real entry points, owners, callers and failure paths within the slice; do not edit code or hide gaps. Collect EVERY required explorer through its accepted native completion path before explanation."
     },
     {
       "id": "independent-explainer",
-      "text": "Resolve `how explainer` with pstack_route and spawn ONE independent read-only native sessions_spawn explainer with emitted arguments on BOTH paths. Adapt the [explainer brief](../upstream/skills/how/references/explainer-prompt.md) with the original question and all collected explorer findings for complex work, or omit explorer findings for simple work. The explainer checks source to reconcile overlaps/contradictions and fill bounded gaps, not re-explore everything. Missing planning, a required explorer, the explainer or accepted collection leaves the named explanation gate BLOCKED; sequential parent exploration/prose never substitutes."
+      "text": "Resolve `how explainer` with pstack_route and spawn ONE independent read-only native sessions_spawn explainer with emitted arguments on BOTH paths. Adapt the [explainer brief](legacy/how/explainer-prompt.md) with the original question and all collected explorer findings for complex work, or omit explorer findings for simple work. The explainer checks source to reconcile overlaps/contradictions and fill bounded gaps, not re-explore everything. Missing planning, a required explorer, the explainer or accepted collection leaves the named explanation gate BLOCKED; sequential parent exploration/prose never substitutes."
     },
     {
       "id": "explanation-output",

@@ -67,6 +67,10 @@
     {
       "id": "before-measurement",
       "text": "Before measuring, name the decision-changing result and noise floor under principle-explain-the-number. Stop when run-to-run spread exceeds the effect; a retrospective explanation does not satisfy that gate."
+    },
+    {
+      "id": "worker-rules",
+      "text": "15. Start every helper, code-writing delegate or other agent you start with the first kickoff line `Read <absolute path of native/worker-rules.md> before anything else.`, then give it only the goal and the task. The [worker rules](worker-rules.md) carry the operator's bar for the run: they bind a worker even where its kickoff does not repeat them, and native authorization, scope and explicit named gates still win over them. Native controllers write their own child briefs and are unchanged."
     }
   ]
 }

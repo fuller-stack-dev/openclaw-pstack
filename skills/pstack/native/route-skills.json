@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "kind": "manual-route-discovery-only",
-  "upstreamCommit": "c742dd61706fbacc1b95f1a20b7b988cf096ce6c",
+  "upstreamCommit": "9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc",
   "semanticReview": "NOT-PERFORMED-BY-THIS-GENERATOR",
   "inputs": [
     {
       "path": "source-manifest.json",
-      "bytes": 172291,
-      "sha256": "0bc169df64293221c7e2b9e3990ed34d7fb5c5104f762842fdeda68b2b6cb0df"
+      "bytes": 166735,
+      "sha256": "f3075ee92d4d2d4fa6929bc124107ffa856db76637f9bd7501504eb72e598f55"
     },
     {
       "path": "native/routes.json",
-      "bytes": 3516,
-      "sha256": "8b595473d1c570a190aefa16fc72cba6386a66926f79377d086d466f60f510e3"
+      "bytes": 3546,
+      "sha256": "a7b4d926add4e92c673df7de7e84d7f070fa02060ee2c80e39a5d554926284d3"
     },
     {
       "path": "native/workflows.md",
-      "bytes": 117668,
-      "sha256": "a8a2b3bbb3cf8c9f1690e73b96d1dbfbb196d85474d4efc4d312fcb18a6a949f"
+      "bytes": 119691,
+      "sha256": "46caf5cf0da20f154e534469a63b835cb5df6498924fc8bf7277153ed1a30847"
     },
     {
       "path": "native/playbooks.md",
@@ -36,8 +36,8 @@
     },
     {
       "path": "native/requirements/architect.json",
-      "bytes": 5213,
-      "sha256": "196b52f1d2dadef58da9e5646cc204209576f404d064c4e1fc818c1612f158c2"
+      "bytes": 5049,
+      "sha256": "b6393da4065ee8431903dfa155506e7770440f6772fb81f6230ff7604ac85aca"
     },
     {
       "path": "native/requirements/show-me-your-work.json",
@@ -66,8 +66,8 @@
     },
     {
       "path": "native/requirements/orchestrate.json",
-      "bytes": 6585,
-      "sha256": "5716fa200d09c0cca4f67a84add784aba8eb1466f913413fac8df92b99af2d56"
+      "bytes": 6534,
+      "sha256": "de7998e78f8e668e6d231ec3413ad33f7e410f65666c6343fbdfd0e7926ea8c1"
     },
     {
       "path": "native/requirements/eval.json",
@@ -81,8 +81,8 @@
     },
     {
       "path": "native/requirements/reflect.json",
-      "bytes": 5391,
-      "sha256": "8440bfbabb6f61aa6c1fdc9273c997cbb089aaffec449ce2f5a292b99041adac"
+      "bytes": 5091,
+      "sha256": "5ac6c7defb0c2ab9c28ec8e16ba39ae56dbc0cdb452803f4af927e6105f344a1"
     },
     {
       "path": "native/requirements/hillclimb.json",
@@ -141,18 +141,18 @@
     },
     {
       "path": "native/requirements/multi-phase-plan.json",
-      "bytes": 19184,
-      "sha256": "39ff3928387c8242274b93faab28c70dc7cb03fc87f99e482497ee871ede73ef"
+      "bytes": 19135,
+      "sha256": "436e78f88b1d9eee54426e9ed1bb024245e6388cf7f4b8c919a656935e8f5482"
     },
     {
       "path": "native/requirements/how.json",
-      "bytes": 3745,
-      "sha256": "400404054008215265220ef8bc949d7f5e39a68c01326391aa541e39fb6590b4"
+      "bytes": 3604,
+      "sha256": "223f0bab94c7c5c17a72a8fb6a6bb6b8ac7cf517e4896ed2bd1b7c9a712ee940"
     },
     {
       "path": "native/requirements/why.json",
-      "bytes": 6906,
-      "sha256": "883c41945465100dc12bb735989f6ec7f8789d55e001da063e504132518e3560"
+      "bytes": 6537,
+      "sha256": "5ce3f5b6cb9a5f0279aea11590c50bdc69d626e73f27905929dbc1b8780b13fa"
     },
     {
       "path": "native/requirements/teach.json",
@@ -161,8 +161,8 @@
     },
     {
       "path": "native/requirements/recall.json",
-      "bytes": 6211,
-      "sha256": "a379fdea5dd2545fe652e601e604491c998d8c38a62e92364305cd9751c2aaef"
+      "bytes": 6163,
+      "sha256": "457f1bb113717c65f1c0fe9d7f1d7666436c3a7c3ad7eca36a2591f24e072cc1"
     },
     {
       "path": "native/requirements/investigation.json",
@@ -206,13 +206,13 @@
     },
     {
       "path": "native/requirements/sharpen.json",
-      "bytes": 1432,
-      "sha256": "dffb2783992c48f307f3f00f862d17b73bbe8826455e67521a1c6b6d92dac3b8"
+      "bytes": 1604,
+      "sha256": "00674a9c2886f614ef5919b9e4f7e7904ee5c25529695e3f5697472e6105ad88"
     },
     {
       "path": "native/requirements/poteto-mode.json",
-      "bytes": 8811,
-      "sha256": "2d4d39abef503a00f80b7553d00d0f4d6a8440fa2babfd6d154fd0f0bf2debf7"
+      "bytes": 9363,
+      "sha256": "ae4da1f90325dfe872b8856789ad4d5fee5d00e51b946f0c1521ba21291d00cb"
     },
     {
       "path": "native/requirements/setup-pstack.json",
@@ -283,6 +283,11 @@
       "path": "native/requirements/ketchup-video.json",
       "bytes": 3535,
       "sha256": "0f58ee080819a4b6c46aab656325f736120e995bf128ada067a22c7708d01f84"
+    },
+    {
+      "path": "native/requirements/reframe.json",
+      "bytes": 1939,
+      "sha256": "df07845470c79aaea2c99dd1aef6f0ea1d14b4f93bc313abed45809266355d35"
     }
   ],
   "files": [
@@ -292,7 +297,7 @@
       "sha256": "bb071292d79d0829b7faa40ddf5f73cd950b0837703b9b22d6344690d9ed4ef8",
       "route": "poteto-mode",
       "document": "workflows.md",
-      "sectionSha256": "60fc08fd194f4efa9314e0edc9c62fbc9294fd2fbffc0c5dfea23ae7415d6f1e",
+      "sectionSha256": "3632337638d4cf53670b0387222a8ef33b1f436b285fc94472a0197fa2abf613",
       "requirementIds": [
         "playbook-checklist",
         "conditional-triggers",
@@ -308,7 +313,8 @@
         "poteto-mode-rerun-rejected",
         "poteto-mode-checklist",
         "poteto-mode-claim-labels",
-        "before-measurement"
+        "before-measurement",
+        "worker-rules"
       ]
     },
     {
@@ -317,7 +323,7 @@
       "sha256": "6f37e5237a0a24a579bc67f0b71f1c39bf48a07e518dca6f474bb338388ab0ea",
       "route": "poteto-help",
       "document": "workflows.md",
-      "sectionSha256": "823c0295348c45e5448678f4dc0c2d731b65f2f53def63501687ac77d6ac7677",
+      "sectionSha256": "3ffa77a7a96f9f85bc314f6329efab2c6758f25c36db659edb82fd16fa5ab2be",
       "requirementIds": [
         "poteto-help-example"
       ]
@@ -344,7 +350,7 @@
       "sha256": "2d17410ea53a5888e0660182f836475c783c59d77ef2fb6939f187d0e28aa09b",
       "route": "how",
       "document": "workflows.md",
-      "sectionSha256": "9d152345e5f3ba09dbb2e65866f0cac0b7512a689308b73d7d3840faed93250a",
+      "sectionSha256": "0e03eae8275fc95d290f0bdfc03630265d94b91481615dba8488c2f0e6d0b5de",
       "requirementIds": [
         "complexity-branch",
         "explorer-wave",
@@ -359,7 +365,7 @@
       "sha256": "b6cd2f72246c6f8f6b9aae67ccc6becdbd661f557726423d4f4a3aa61e0e664a",
       "route": "why",
       "document": "workflows.md",
-      "sectionSha256": "a9c19b2d8230aef63fee3211cb10028a516bcd3c0ee69061646fd5a13ac88de9",
+      "sectionSha256": "67289558650db588a16a8aedf7eaf1fc6cacdcba4884c31ddcc8e20be0f4c06d",
       "requirementIds": [
         "code-anchor",
         "seven-category-coverage",
@@ -689,11 +695,27 @@
       "sha256": "650262e50c49087d04c8929344533590477f19e8063dc3f6bbc702a715265c67",
       "route": "sharpen",
       "document": "workflows.md",
-      "sectionSha256": "07e68a869dd69d4d248342178b0713b8b02f30855d796d8d0360b7702ff5d245",
+      "sectionSha256": "b2f60731edb605fb8226c356ec59754363dac8e8b057d59b7e586b5b3c0fbd81",
       "requirementIds": [
         "four-observations",
         "preserve-choices",
         "rewrite-only-not-execution"
+      ]
+    },
+    {
+      "path": "pstack-reframe/SKILL.md",
+      "bytes": 1651,
+      "sha256": "9a0abd9d46acb222a5183aebaf7f9212a2685fe7d8981c41921741c699ee41fa",
+      "route": "reframe",
+      "document": "workflows.md",
+      "sectionSha256": "a5e57e9b806333b25eb2317bc787b058fae6168829682bf93df955fd25d68ac5",
+      "requirementIds": [
+        "read-only-from-their-material",
+        "problem-candidates",
+        "ranked-terms",
+        "neighboring-fields",
+        "overlooked-and-rewrite",
+        "verified-citations"
       ]
     },
     {
@@ -796,7 +818,7 @@
       "sha256": "060b202663a126ebfb4d5f967b21bfa9e4077bf1d4c07d80f47212048ddbd107",
       "route": "reflect",
       "document": "workflows.md",
-      "sectionSha256": "a02feed5c47d9563a4470339576be6cd65e4a74b25f86712e2c399000236b8b4",
+      "sectionSha256": "389aa177bc25a1ff21ea8e7680416603c5e493bc6bc85edda6b784dcd12f2d98",
       "requirementIds": [
         "scope",
         "parallel-lenses",
@@ -1648,6 +1670,6 @@
       ]
     }
   ],
-  "restoredRequirementRoutes": 52,
-  "restoredGates": 796
+  "restoredRequirementRoutes": 53,
+  "restoredGates": 803
 }

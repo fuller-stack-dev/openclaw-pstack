@@ -21,6 +21,8 @@ For long routed phases, spawn announcing children (without `collect`; a collecto
 
 14. Before measuring, name the decision-changing result and noise floor under principle-explain-the-number. Stop when run-to-run spread exceeds the effect; a retrospective explanation does not satisfy that gate.
 
+15. Start every helper, code-writing delegate or other agent you start with the first kickoff line `Read <absolute path of native/worker-rules.md> before anything else.`, then give it only the goal and the task. The [worker rules](worker-rules.md) carry the operator's bar for the run: they bind a worker even where its kickoff does not repeat them, and native authorization, scope and explicit named gates still win over them. Native controllers write their own child briefs and are unchanged.
+
 ## poteto-help
 1. Read the native README and route index, not upstream setup instructions.
 2. Read the best matching native route/source file before answering the usage question without starting work. Lead with the answer, give at most ONE example prompt using `/pstack <route> <request>`, then return a VERIFIED source pointer to the file/section the answer came from. Prefer a resolving package/workspace path and anchor when no public copy is verified; never fabricate a public URL or link an unread source. Help starts no task work and does not activate mode.
@@ -30,6 +32,7 @@ For long routed phases, spawn announcing children (without `collect`; a collecto
 | Need | Native route |
 | --- | --- |
 | Rewrite a prompt deeper, not bigger; four observations then the rewrite (output-only on explicit request), never does the task | `sharpen` |
+| Learn the expert words for what you are building, with checked sources and words borrowed from neighboring fields, then get your description rewritten with them; never does the task | `reframe` |
 | Catch up in plain words, with every waiting user decision listed and decidable from the reply alone | `ketchup` |
 | Show factual work in a short subtitled slide video, with waiting calls below | `ketchup-video` |
 | Check a TLA+ model and show reader-visible states and replayed bug paths | `statechart` |
@@ -255,8 +258,16 @@ Read [ketchup](#ketchup) and the complete [Ketchup video guide](artifacts.md#ket
 
 ## sharpen
 1. Keep this route read-only and make the task deeper, not bigger. BEFORE the rewrite, give FOUR concise observations: (1) what a top professional would do that the prompt does not ask for, (2) the rawest material they would start from instead of digested summaries, (3) their specific methods/tools, and (4) what other than the agent or user would independently show the result is right. These observations are part of the answer, not hidden analysis.
-2. Preserve the original goal and all explicit constraints, required scope and safety gates. Leave user-owned choices open instead of deciding them. Remove only self-imposed complexity; do not enlarge the task or turn a suggestion into authority.
+2. Preserve the original goal and all explicit constraints, required scope and safety gates. Have the rewritten prompt ask the agent to prototype any choice an experiment can settle and recommend an option based on what it observed. Leave product or preference choices that no experiment can settle for the user to make. Remove only self-imposed complexity; do not enlarge the task or turn a suggestion into authority.
 3. After the four observations, return the rewritten prompt asking for exactly that deeper approach. Do NOT execute the underlying task, edit files, start jobs or publish. If the caller EXPLICITLY requests output-only, return only the rewrite and identify that as the deliberate output-only adaptation when explaining the route, not a silent loss of the default four-observation contract.
+
+## reframe
+1. Keep this route read-only and explanatory: it teaches the expert words for what the operator is building and rewrites their description. It does not implement, edit files, start jobs or publish. Start from the operator’s own authorized files, code and description in the current task scope, not a summary of them.
+2. If the description could name more than one problem, FIRST list the two or three problems it could be, each with the one term that names it and the sign that would tell it apart from the others. Then teach the words for the most likely one and say why you picked it.
+3. Give 8 to 12 terms, ranked by how much each would change what gets built. For each, give the word and its meaning in one plain sentence, the part of their description it names, one real project, paper or system that uses it that way with a link, and what it lets them ask an agent for.
+4. Pick 2 or 3 neighboring fields that solved the same shape of problem under other names. For each, say what carries over, where the analogy breaks, and which terms come back.
+5. Name what they didn’t mention but should care about. Then rewrite their description with the new words.
+6. Open every link through authorized native web or document readers and confirm it uses the term that way. Cut any citation you can’t confirm, including every link when no authorized reader can open it, and say so. No padding.
 
 ## bro
 1. Restate your last substantive assistant message. Use plain everyday words, not the user’s last message or a tool receipt.

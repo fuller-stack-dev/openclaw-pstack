@@ -6,9 +6,9 @@ Package: `@fuller-stack-dev/openclaw-pstack` · plugin id: `pstack` · version: 
 Maintenance owner: fuller-stack-dev; report bugs through this repository's issues.
 
 Pstack owns workflow; OpenClaw owns secure execution. The plugin supplies
-exact-session opt-in, 17-role model planning, 34 workflow routes, 24 principles
-and 23 playbooks. It registers two model-readable guidance skills, 57 manual-only
-route skills, `/pstack` and `/poteto_mode` plus 57 literal `pstack-` route
+exact-session opt-in, 17-role model planning, 35 workflow routes, 24 principles
+and 23 playbooks. It registers two model-readable guidance skills, 58 manual-only
+route skills, `/pstack` and `/poteto_mode` plus 58 literal `pstack-` route
 commands, read-only pstack_route, pstack_plan_check and pstack_brief, pstack_workflow,
 operator-opt-in pstack_trail and pstack_worktree_audit, and before_prompt_build plus
 narrowly matched before_tool_call hooks.
@@ -172,7 +172,7 @@ qualification, change native checkpoint limits, or authorize activation.
 | `/pstack <task>` | Validate, activate, continue through the ordinary host agent |
 | `/poteto_mode …` | Alias with the same state and authority |
 | `/pstack migrate` | Owner-only online legacy import; see migration notes below |
-| `/pstack-<route> [request]` | Select one of 57 routes; task routes use the same authorized exact-session mode |
+| `/pstack-<route> [request]` | Select one of 58 routes; task routes use the same authorized exact-session mode |
 | `/pstack-architect`, `-arena`, `-interrogate`, `-swarm`, `-how`, `-why`, `-reflect` | Native controller on a capable host (see above); skill-guided otherwise. Optional leading `design-only`/`checkpoint`/`implement` and `how-why`/`how-only`/`greenfield` (architect, either order) or `simple`/`complex[=2-4]` (how) |
 | `/pstack resume [id] [approve [notes] \| revise <notes> \| correct <errors> \| cancel]` | Continue, decide or cancel the session's native workflow; never downgrades to v1. `correct` asks for one corrected deliverable: reflect's rows at approval, or the delivered result of a completed how, why or interrogate workflow (named by id) |
 | `/pstack-poteto-help` / `/pstack-setup-pstack` | The agent answers your question read-only, from the native sources and current host facts: no activation, config writes, jobs or task execution. Static help only when the invocation cannot continue the agent |
@@ -184,7 +184,7 @@ limitation elsewhere; neither activates. Multiword tasks such as
 `/pstack architect a parser design` work as ordinary skill-guided tasks.
 Plain-language mentions, skill attachments, children and new/reset incarnations
 do not inherit or enable sticky mode. The original pstack/poteto-mode guidance
-skills remain model-readable and non-user-invocable. The 57 generated route skills
+skills remain model-readable and non-user-invocable. The 58 generated route skills
 are explicitly user-invocable but hidden from model auto-selection. At the pinned
 host, picker command names are sanitized to underscores (and can be truncated or
 deconflicted). The literal `/pstack-architect` spelling is supplied by native plugin
@@ -192,7 +192,7 @@ command registration, not by pretending frontmatter preserves hyphens.
 
 Bare route names are **off by default**. An operator can explicitly opt in with
 `plugins.entries.pstack.config.bareRouteAliases=true` under normal configuration
-authority. Only the reviewed 57 route names are requested; no `loop` alias or
+authority. Only the reviewed 58 route names are requested; no `loop` alias or
 reserved ownership is requested. Native core-name and existing-plugin collision
 checks remain authoritative and never overwrite the incumbent. Inspect registration
 diagnostics after opt-in. This is not a command-runtime/subagent capability grant.
@@ -235,12 +235,12 @@ Both are skill-guided ordinary-agent paths, except the literal commands of the
 seven native controllers on a capable host.
 `help` aliases `poteto-help`; `setup` aliases `setup-pstack`.
 
-- **Workflows (34):** poteto-mode, poteto-help, setup-pstack, how, why, teach,
+- **Workflows (35):** poteto-mode, poteto-help, setup-pstack, how, why, teach,
   blast-radius, architect, arena, swarm, interrogate, no-comments, statechart, tdd,
   benchmark-checklist, figure-it-out, create-verification-skill,
   maintain-verification-skill, create-formal-verification-skill,
   maintain-formal-verification-skill, recall, ketchup, ketchup-video, in-your-own-words, sharpen,
-  bro, unslop, technical-writing, typescript-best-practices, show-me-your-work,
+  reframe, bro, unslop, technical-writing, typescript-best-practices, show-me-your-work,
   automate-me, reflect, correct, make-bot-ui.
 - **Playbooks (23):** investigation, bug-fix, perf-issue, hillclimb,
   runtime-forensics, trace-forensics, feature, refactoring, prototype,
@@ -304,9 +304,9 @@ decision; the qualified tool path and historical continuations are not that proo
   agent-attested phase evidence and does not spawn, collect, approve, wait or
   schedule. No broad `reply_dispatch` hook or trusted-official-only model-catalog
   fallback.
-- All 573 files in `skills/pstack/upstream` are pinned, source-only MIT reference.
+- All 554 files in `skills/pstack/upstream` are pinned, source-only MIT reference.
   Their scripts/tests/agent definitions are neither executed nor registered.
-  Only the three manifest roots load (two base skills and 57 manual route guides).
+  Only the three manifest roots load (two base skills and 58 manual route guides).
   The original source includes scripts targeting Cursor and other runtimes. Their
   dependency installers, transcript readers and orchestration scripts are not
   native capabilities; use the linked native adapters, not those scripts.
@@ -475,8 +475,8 @@ reviewed future command and external readiness gates. No workflow publishes.
 ## License and attribution
 
 MIT; see [LICENSE](LICENSE) and [NOTICE](NOTICE). Vendored pstack is Lauren Tan's
-MIT work from `cursor/plugins` v0.15.36 at
-`c742dd61706fbacc1b95f1a20b7b988cf096ce6c`. Its original license is preserved in
+MIT work from `cursor/plugins` v0.15.48 at
+`9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc`. Its original license is preserved in
 `skills/pstack/upstream/LICENSE`. Adaptation and maintenance belong to
 fuller-stack-dev, with no claim of endorsement by Cursor or the upstream author.
 

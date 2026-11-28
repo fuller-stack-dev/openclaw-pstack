@@ -4,12 +4,7 @@
   "document": "workflows.md",
   "priority": "P2",
   "upstream": [
-    "skills/why/SKILL.md",
-    "skills/why/references/investigator-prompt.md",
-    "skills/why/references/synthesizer-prompt.md",
-    "skills/why/references/epistemics.md",
-    "skills/why/references/source-playbook.md",
-    "skills/why/references/sources/incident-postmortem.md"
+    "skills/why/SKILL.md"
   ],
   "gates": [
     {
@@ -22,7 +17,7 @@
     },
     {
       "id": "parallel-investigators",
-      "text": "Resolve `why investigators` through pstack_route and launch independent native sessions_spawn investigators concurrently with emitted arguments, one per available source in the category map, each owning one source/connector rather than combining unrelated sources. Source control ALWAYS needs an investigator unless the rare trivial-target exception below applies; unavailable source-control access leaves that coverage gate BLOCKED. Adapt the [investigator brief](../upstream/skills/why/references/investigator-prompt.md), the matching [source playbook](../upstream/skills/why/references/source-playbook.md), and [incident-postmortem queries](../upstream/skills/why/references/sources/incident-postmortem.md) for defensive code. Supply the question and common anchor. Investigators do not write or send anything; use inherited tool policy, not an invented read-only flag that removes required readers."
+      "text": "Resolve `why investigators` through pstack_route and launch independent native sessions_spawn investigators concurrently with emitted arguments, one per available source in the category map, each owning one source/connector rather than combining unrelated sources. Source control ALWAYS needs an investigator unless the rare trivial-target exception below applies; unavailable source-control access leaves that coverage gate BLOCKED. Adapt the [investigator brief](legacy/why/investigator-prompt.md), the matching [source playbook](legacy/why/source-playbook.md), and [incident-postmortem queries](legacy/why/sources/incident-postmortem.md) for defensive code. Supply the question and common anchor. Investigators do not write or send anything; use inherited tool policy, not an invented read-only flag that removes required readers."
     },
     {
       "id": "investigator-evidence",
@@ -30,7 +25,7 @@
     },
     {
       "id": "independent-synthesizer",
-      "text": "After collecting every accepted investigator through its native completion path, resolve `why synthesizer` with pstack_route and spawn ONE independent native sessions_spawn synthesizer using emitted arguments, the question, anchor, ALL findings/nulls/skips, [synthesis brief](../upstream/skills/why/references/synthesizer-prompt.md) and full [epistemics framework](../upstream/skills/why/references/epistemics.md). It weighs evidence, merges overlaps, surfaces contradictions, spot-checks citations through authorized readers and makes no writes. Missing a required investigator, planning, synthesis or accepted collection leaves that named gate BLOCKED; a sequential parent pass is never independent investigation/synthesis."
+      "text": "After collecting every accepted investigator through its native completion path, resolve `why synthesizer` with pstack_route and spawn ONE independent native sessions_spawn synthesizer using emitted arguments, the question, anchor, ALL findings/nulls/skips, [synthesis brief](legacy/why/synthesizer-prompt.md) and full [epistemics framework](legacy/why/epistemics.md). It weighs evidence, merges overlaps, surfaces contradictions, spot-checks citations through authorized readers and makes no writes. Missing a required investigator, planning, synthesis or accepted collection leaves that named gate BLOCKED; a sequential parent pass is never independent investigation/synthesis."
     },
     {
       "id": "confidence-output",

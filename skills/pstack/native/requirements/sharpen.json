@@ -13,7 +13,7 @@
     },
     {
       "id": "preserve-choices",
-      "text": "Preserve the original goal and all explicit constraints, required scope and safety gates. Leave user-owned choices open instead of deciding them. Remove only self-imposed complexity; do not enlarge the task or turn a suggestion into authority."
+      "text": "Preserve the original goal and all explicit constraints, required scope and safety gates. Have the rewritten prompt ask the agent to prototype any choice an experiment can settle and recommend an option based on what it observed. Leave product or preference choices that no experiment can settle for the user to make. Remove only self-imposed complexity; do not enlarge the task or turn a suggestion into authority."
     },
     {
       "id": "rewrite-only-not-execution",

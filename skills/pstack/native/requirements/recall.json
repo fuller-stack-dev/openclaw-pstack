@@ -5,8 +5,7 @@
   "priority": "P2",
   "upstream": [
     "skills/recall/SKILL.md",
-    "skills/why/SKILL.md",
-    "skills/why/references/source-playbook.md"
+    "skills/why/SKILL.md"
   ],
   "gates": [
     {

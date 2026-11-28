@@ -33,7 +33,7 @@ The comment reviewer deliberately differs from upstream comment-sicko:
 - No default scope: without a parent-supplied file list it stops and asks, instead of reviewing the diff against `main`.
 - Safety rationale is an added keep clause.
 - `// prettier-ignore` is no longer kept unconditionally; like any suppression it needs a justified keep or a proposal.
-- Upstream's `/how` and `/why` calls become direct investigation of the named symbol.
+- Upstream's symbol trace and `/why` call (a `/how` call before v0.15.48) become direct investigation of the named symbol.
 
 A correctness or safety suppression deletion names the suppressed symbol, and a `MUST KILL` finding in the same file must name that symbol. A report that edits application code, widens scope or both keeps and deletes one comment fails its check. The delegate reads only parent-supplied native paths, never Cursor plugin directories, and returns `BLOCKED` naming any missing one. Its `PASS` needs no blockers, only passing checks, and at least one check when it changed files.
 

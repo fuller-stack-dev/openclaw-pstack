@@ -5,7 +5,6 @@
   "priority": "P1",
   "upstream": [
     "skills/poteto-mode/SKILL.md",
-    "skills/poteto-mode/playbooks/orchestrate.md",
     "skills/show-me-your-work/SKILL.md",
     "skills/swarm/SKILL.md"
   ],

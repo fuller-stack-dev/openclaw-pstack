@@ -4,13 +4,13 @@
   "files": [
     {
       "path": "ADAPTATION.md",
-      "bytes": 10586,
-      "sha256": "03e0576c93bb13f2f3c6846c6bba15cddf57a45aae152fc516ead41b0c8ef362"
+      "bytes": 17377,
+      "sha256": "6c917c9d18a86b7e7454f583c860aa1fc1c0c2d339e598272e6df1af790928c7"
     },
     {
       "path": "README.md",
       "bytes": 3213,
-      "sha256": "3cc9afa10262c6649cbe2f9783dc827dc0019591d6159a8476a5cf857062eb30"
+      "sha256": "8a9cd4c0457835010e732afea7fd932c206c1e4c476aae85c22533094dfe7a7b"
     },
     {
       "path": "SKILL.md",
@@ -19,8 +19,8 @@
     },
     {
       "path": "native/agent-briefs.md",
-      "bytes": 9728,
-      "sha256": "ef8abfeffed823b88dc7d322fbf901aca15ac98f05ddb1cf9ae7eb965d8f1262"
+      "bytes": 9765,
+      "sha256": "d75acd7550f81e6810a58610ffa704a6de45c54faed0c0f3e842f0ec4f073f39"
     },
     {
       "path": "native/agents/comment-sicko.md",
@@ -30,7 +30,7 @@
     {
       "path": "native/agents/contracts.json",
       "bytes": 17638,
-      "sha256": "9f91e4b2ce04f6406cabd287e9ec56df554a77a14d1db3e0736e95664898861f"
+      "sha256": "c557da2e4162e9c6c6b4ffc5097b9a91518595d63ae2d912464ee15d28be5a9d"
     },
     {
       "path": "native/agents/interrogate-adversary.md",
@@ -55,7 +55,7 @@
     {
       "path": "native/artifacts.md",
       "bytes": 8886,
-      "sha256": "1477efa003a06c6970a70a8b033569d0a0f48f9507bc00acd5950df6b9e796c4"
+      "sha256": "31d37714ca245a0cfa65d50a97fbe3a366c6a1a08728c784127576c2cc1fc903"
     },
     {
       "path": "native/automation/README.md",
@@ -85,7 +85,7 @@
     {
       "path": "native/contract.md",
       "bytes": 21469,
-      "sha256": "6f999398996d9273caa6943e8a62f7fc12a72ac4e933c812c49dec72bb9aff91"
+      "sha256": "3ffaa6c6fa00a37a914863389095d895f2f985ffcdc31e90f1d670ce60800d56"
     },
     {
       "path": "native/delegation.md",
@@ -96,6 +96,21 @@
       "path": "native/interrogate-executed.md",
       "bytes": 4064,
       "sha256": "42fd7ff947d73cf49ed487eb455b3067591970ec75d5d94131b9b31788473254"
+    },
+    {
+      "path": "native/legacy/README.md",
+      "bytes": 1521,
+      "sha256": "d390ad0322749827121ae29357bc8a947a8d1ca94af3e842461274437fb62566"
+    },
+    {
+      "path": "native/legacy/how/explainer-prompt.md",
+      "bytes": 3085,
+      "sha256": "ddb89cebefc24e2b54517a331aedfe045b6971e101f45c71b8cef4cccff45bff"
+    },
+    {
+      "path": "native/legacy/how/explorer-prompt.md",
+      "bytes": 1135,
+      "sha256": "6300128385ee940fd42ecb84b0e623435440a2dc283eae54ee4a52ba56947ba1"
     },
     {
       "path": "native/legacy/interrogate/README.md",
@@ -128,6 +143,86 @@
       "sha256": "7f680cf7f0dd26743f04e6c64e57cfa4621288b45939958a8686b051f9cdc6e7"
     },
     {
+      "path": "native/legacy/reflect/divergent-reviewer.md",
+      "bytes": 3668,
+      "sha256": "f6030d88e20e906ef5e2d9ba44cb013ce610c49c2fe2ef74c377d32e0dc9e939"
+    },
+    {
+      "path": "native/legacy/reflect/judgment-reviewer.md",
+      "bytes": 3107,
+      "sha256": "38f917619fbf346062d643e0ad6b12fc952d58678dfcbbf42ffcf6d8b9c08307"
+    },
+    {
+      "path": "native/legacy/reflect/synthesizer.md",
+      "bytes": 4141,
+      "sha256": "6af816963de74d1a1aef4070273c1ff533d2072732e488e159ddc0b299fec3cd"
+    },
+    {
+      "path": "native/legacy/reflect/tooling-reviewer.md",
+      "bytes": 4448,
+      "sha256": "f81b8697e7366fbbc18feba52c6e3253a101f751091364ebc4396a1d9b5753b4"
+    },
+    {
+      "path": "native/legacy/why/epistemics.md",
+      "bytes": 6736,
+      "sha256": "d54a2361b2d5973bc3fe2edf62f446d87935974d4b40d47f23b9529f956ca758"
+    },
+    {
+      "path": "native/legacy/why/investigator-prompt.md",
+      "bytes": 5554,
+      "sha256": "c44afba186f899094f3694e6c9d6de5d14ff7c4ce28b787a9f50fc789c9a7fc3"
+    },
+    {
+      "path": "native/legacy/why/source-playbook.md",
+      "bytes": 1363,
+      "sha256": "9ae9dcb9d09111c9facc68510331c5aba4aed9b1b057314ff1fc0e166ad3993a"
+    },
+    {
+      "path": "native/legacy/why/sources/code-archaeology.md",
+      "bytes": 1440,
+      "sha256": "a4a3970e9db448054aed676f3f7feeee667b4b69f0bd57c8fd72b751be687cc7"
+    },
+    {
+      "path": "native/legacy/why/sources/databricks.md",
+      "bytes": 6994,
+      "sha256": "236ede7aab6454662a992db088a5393537a5233a4c26719c93188f9e174488f6"
+    },
+    {
+      "path": "native/legacy/why/sources/datadog.md",
+      "bytes": 4971,
+      "sha256": "b139faac5dc11b8f26c8255dce6033c1a6ac143b038d3dd103f2034c5dbec9cd"
+    },
+    {
+      "path": "native/legacy/why/sources/incident-postmortem.md",
+      "bytes": 372,
+      "sha256": "bf2661f1a81c37700884a45b77d6289be0c802b065febced31990e6564510839"
+    },
+    {
+      "path": "native/legacy/why/sources/linear.md",
+      "bytes": 2996,
+      "sha256": "01304e7f1badfcfb78babbb0edcadeb3cc8dd3f713793420cdff24ba190f907c"
+    },
+    {
+      "path": "native/legacy/why/sources/notion.md",
+      "bytes": 2853,
+      "sha256": "3bcfa695c49dfad4ac036d5d7181c12585f55ac04f1936198d16ab75a2788997"
+    },
+    {
+      "path": "native/legacy/why/sources/sentry.md",
+      "bytes": 2089,
+      "sha256": "2d4f83048eac1df530b399e2aed75dd7c9c18577b7665420aaeb96d0ceb0b702"
+    },
+    {
+      "path": "native/legacy/why/sources/slack.md",
+      "bytes": 1336,
+      "sha256": "3bc6309f5c7b26ace3b919dbd7f7b048861dd2020f910fe24f656cc74b3b661c"
+    },
+    {
+      "path": "native/legacy/why/synthesizer-prompt.md",
+      "bytes": 7185,
+      "sha256": "2334e5a6ff0fd06869823db33c24c83e319d9bdf0bb30ce94a08f186f59a8381"
+    },
+    {
       "path": "native/model-routing.md",
       "bytes": 22914,
       "sha256": "72e05d0d1892df121d0cb25e6bef655ffb3792044dbc383d0a309046e47f2d33"
@@ -149,8 +244,8 @@
     },
     {
       "path": "native/requirements/architect.json",
-      "bytes": 5213,
-      "sha256": "196b52f1d2dadef58da9e5646cc204209576f404d064c4e1fc818c1612f158c2"
+      "bytes": 5049,
+      "sha256": "b6393da4065ee8431903dfa155506e7770440f6772fb81f6230ff7604ac85aca"
     },
     {
       "path": "native/requirements/arena.json",
@@ -239,8 +334,8 @@
     },
     {
       "path": "native/requirements/how.json",
-      "bytes": 3745,
-      "sha256": "400404054008215265220ef8bc949d7f5e39a68c01326391aa541e39fb6590b4"
+      "bytes": 3604,
+      "sha256": "223f0bab94c7c5c17a72a8fb6a6bb6b8ac7cf517e4896ed2bd1b7c9a712ee940"
     },
     {
       "path": "native/requirements/interrogate.json",
@@ -274,8 +369,8 @@
     },
     {
       "path": "native/requirements/multi-phase-plan.json",
-      "bytes": 19184,
-      "sha256": "39ff3928387c8242274b93faab28c70dc7cb03fc87f99e482497ee871ede73ef"
+      "bytes": 19135,
+      "sha256": "436e78f88b1d9eee54426e9ed1bb024245e6388cf7f4b8c919a656935e8f5482"
     },
     {
       "path": "native/requirements/no-comments.json",
@@ -289,8 +384,8 @@
     },
     {
       "path": "native/requirements/orchestrate.json",
-      "bytes": 6585,
-      "sha256": "5716fa200d09c0cca4f67a84add784aba8eb1466f913413fac8df92b99af2d56"
+      "bytes": 6534,
+      "sha256": "de7998e78f8e668e6d231ec3413ad33f7e410f65666c6343fbdfd0e7926ea8c1"
     },
     {
       "path": "native/requirements/pause-safely.json",
@@ -309,8 +404,8 @@
     },
     {
       "path": "native/requirements/poteto-mode.json",
-      "bytes": 8811,
-      "sha256": "2d4d39abef503a00f80b7553d00d0f4d6a8440fa2babfd6d154fd0f0bf2debf7"
+      "bytes": 9363,
+      "sha256": "ae4da1f90325dfe872b8856789ad4d5fee5d00e51b946f0c1521ba21291d00cb"
     },
     {
       "path": "native/requirements/prototype.json",
@@ -319,8 +414,8 @@
     },
     {
       "path": "native/requirements/recall.json",
-      "bytes": 6211,
-      "sha256": "a379fdea5dd2545fe652e601e604491c998d8c38a62e92364305cd9751c2aaef"
+      "bytes": 6163,
+      "sha256": "457f1bb113717c65f1c0fe9d7f1d7666436c3a7c3ad7eca36a2591f24e072cc1"
     },
     {
       "path": "native/requirements/refactoring.json",
@@ -329,8 +424,13 @@
     },
     {
       "path": "native/requirements/reflect.json",
-      "bytes": 5391,
-      "sha256": "8440bfbabb6f61aa6c1fdc9273c997cbb089aaffec449ce2f5a292b99041adac"
+      "bytes": 5091,
+      "sha256": "5ac6c7defb0c2ab9c28ec8e16ba39ae56dbc0cdb452803f4af927e6105f344a1"
+    },
+    {
+      "path": "native/requirements/reframe.json",
+      "bytes": 1939,
+      "sha256": "df07845470c79aaea2c99dd1aef6f0ea1d14b4f93bc313abed45809266355d35"
     },
     {
       "path": "native/requirements/runtime-forensics.json",
@@ -349,8 +449,8 @@
     },
     {
       "path": "native/requirements/sharpen.json",
-      "bytes": 1432,
-      "sha256": "dffb2783992c48f307f3f00f862d17b73bbe8826455e67521a1c6b6d92dac3b8"
+      "bytes": 1604,
+      "sha256": "00674a9c2886f614ef5919b9e4f7e7904ee5c25529695e3f5697472e6105ad88"
     },
     {
       "path": "native/requirements/shipping.json",
@@ -404,33 +504,33 @@
     },
     {
       "path": "native/requirements/why.json",
-      "bytes": 6906,
-      "sha256": "883c41945465100dc12bb735989f6ec7f8789d55e001da063e504132518e3560"
+      "bytes": 6537,
+      "sha256": "5ce3f5b6cb9a5f0279aea11590c50bdc69d626e73f27905929dbc1b8780b13fa"
     },
     {
       "path": "native/route-commands.md",
       "bytes": 5500,
-      "sha256": "04eb35c8430beaede4ac35bfc122aff38626cfa113fd0ba5c1db8ace81f2663c"
+      "sha256": "4a25651efa23b0a85825c5dabc02f1637546008631cbeea1b0f37216d3235b52"
     },
     {
       "path": "native/route-skills.json",
-      "bytes": 52257,
-      "sha256": "7f10b6d27592c9a426d87a995e42188f088f77fe61626f917dda3e3d8e2ef242"
+      "bytes": 52980,
+      "sha256": "d4f021a0709eacb7d88a992d74f61d5c8601cd364fd01a1ea630d81a757203f3"
     },
     {
       "path": "native/routes.json",
-      "bytes": 3516,
-      "sha256": "8b595473d1c570a190aefa16fc72cba6386a66926f79377d086d466f60f510e3"
+      "bytes": 3546,
+      "sha256": "a7b4d926add4e92c673df7de7e84d7f070fa02060ee2c80e39a5d554926284d3"
     },
     {
       "path": "native/semantic-overlay.json",
-      "bytes": 121144,
-      "sha256": "703b802cfce396d61c3af98aa5ad9d8328d08695b0bece7472b0b0ac68fb5f6f"
+      "bytes": 110472,
+      "sha256": "ac9d25f947e7dc7825152d51e31d3c38301f170ae71c09afbb1449621e8e2536"
     },
     {
       "path": "native/semantic-overlay.md",
-      "bytes": 155549,
-      "sha256": "cecc0f740f4d907b41c5f3725c03ceecc77594c63c82d697bd4da0dcd612537f"
+      "bytes": 136221,
+      "sha256": "fc1a9e92e0de691e6dc720a38fa29c43b5e6150fc0799b7eda5d9dd6e82ef2d8"
     },
     {
       "path": "native/session-mode.md",
@@ -443,14 +543,19 @@
       "sha256": "64e5b24f8386d1b2eb38f35d46bf47f63c3896da043098f95bc6a009abc6acc7"
     },
     {
+      "path": "native/worker-rules.md",
+      "bytes": 1818,
+      "sha256": "aa7c6a141b80b4109615958eecf4949ce9b6c0ba7158b1f4bb4bb2721f2aae5a"
+    },
+    {
       "path": "native/workflow-ledger.md",
       "bytes": 11102,
       "sha256": "1a24da175f2ee883b0ccf671a2fd22ce78463dffb7d7cc815fa330e70b404ce9"
     },
     {
       "path": "native/workflows.md",
-      "bytes": 117668,
-      "sha256": "a8a2b3bbb3cf8c9f1690e73b96d1dbfbb196d85474d4efc4d312fcb18a6a949f"
+      "bytes": 119691,
+      "sha256": "46caf5cf0da20f154e534469a63b835cb5df6498924fc8bf7277153ed1a30847"
     },
     {
       "path": "native/worktree-audit-adapter.md",
@@ -504,8 +609,8 @@
     },
     {
       "path": "source-manifest.json",
-      "bytes": 172291,
-      "sha256": "0bc169df64293221c7e2b9e3990ed34d7fb5c5104f762842fdeda68b2b6cb0df"
+      "bytes": 166735,
+      "sha256": "f3075ee92d4d2d4fa6929bc124107ffa856db76637f9bd7501504eb72e598f55"
     }
   ],
   "aliasSha256": "6a5ec0be96d24e505449e2bf9bd2e3b8fe2fc3b0b4f29ee3926113aff0ee0da8",

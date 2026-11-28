@@ -2,8 +2,9 @@
 
 ## 1.3.0 — release candidate (unpublished)
 
-- Preserve the exact 573-file upstream source tree, including both new artifact skills, dotfiles, modes and MIT license. Candidate version is 1.3.0; publication remains a separate gate.
+- Preserve the exact 554-file upstream source tree at pstack v0.15.48 (commit 9e278fe), including both artifact skills, dotfiles, modes and MIT license. Candidate version is 1.3.0; publication remains a separate gate.
 - Add statechart and ketchup-video native guidance, literal route commands and manual discovery guides (57 routes).
+- Add the native reframe route (58 routes) and carry upstream's worker rules as native guidance. Upstream's one-file how and why, shorter architect and reflect, and removed Orchestrate playbook do not change the native controllers or guards: the deleted how, why and reflect prompts are retained under native/legacy and the controller briefs resolve them there. See the v0.15.48 dispositions in skills/pstack/ADAPTATION.md.
 - Port one-owner-per-PR orchestration and full-minus-merge autopilot with stacks only for actual dependencies. Preserve native authorization, independent review, CI, custody and continuation boundaries.
 - Refresh reviewed normative mappings and guards; retain removed interrogate references outside the exact mirror for old-record replay. Text coverage is not model-execution or whole-parity proof.
 - Use an explicit reserved fake identity only for the never-pushed interrogate Git fixture. Source commit identity is unaffected.

@@ -7,7 +7,6 @@
     "skills/poteto-mode/SKILL.md",
     "skills/poteto-mode/playbooks/multi-phase-plan.md",
     "skills/poteto-mode/playbooks/prototype.md",
-    "skills/poteto-mode/scripts/check-plan.mjs",
     "skills/swarm/SKILL.md"
   ],
   "gates": [

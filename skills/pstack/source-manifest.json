@@ -2,19 +2,19 @@
   "schema": 1,
   "repository": "https://github.com/cursor/plugins",
   "subdirectory": "pstack",
-  "commit": "c742dd61706fbacc1b95f1a20b7b988cf096ce6c",
-  "version": "0.15.36",
-  "gitTree": "4719e1c4b4c43bac85d4206a8b41dd2899769c1c",
-  "verifiedAgainst": "Local Git tree at exact commit; all 573 disk files matched Git blob hashes and SHA256 of primary blobs; destination modes restored and checked against Git tree",
-  "fileCount": 573,
-  "sourceSkillCount": 58,
+  "commit": "9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc",
+  "version": "0.15.48",
+  "gitTree": "971573532de6714a4ddff8ec39b52d021ebf161a",
+  "verifiedAgainst": "Local Git tree at exact commit; all 554 disk files matched Git blob hashes and SHA256 of primary blobs; destination modes restored and checked against Git tree",
+  "fileCount": 554,
+  "sourceSkillCount": 59,
   "agentDefinitionCount": 2,
   "files": [
     {
       "path": ".cursor-plugin/plugin.json",
       "bytes": 722,
-      "sha256": "d9e56eed06fc8f8920ff532873a403355d35f2905d2c86d1968ec4da0d1a5191",
-      "gitBlob": "1295f46878218d568a037344877f0b603a887696",
+      "sha256": "cc4f2ba19580f50d111231dac77298ed9307e31af4dfd5d9d5fd3e4982256689",
+      "gitBlob": "7f76fb34aeedc3a921951865d4218973514579c2",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -36,25 +36,25 @@
     },
     {
       "path": "README.md",
-      "bytes": 27800,
-      "sha256": "7209937a990b0fee0c16702b8f9e8d75737627f99611cc04ac3a27408f6a23d3",
-      "gitBlob": "bb613a100841eb7da66b0ee0eda1a4f728d0a6dd",
+      "bytes": 28650,
+      "sha256": "3b21e8b4c6f894b4f3c44fbfd85ab49ad4aed6c329b27933b3134ee039083dd2",
+      "gitBlob": "e392d0dd9cf7a71359d83b305f6c9b364112222c",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "agents/comment-sicko.md",
-      "bytes": 2230,
-      "sha256": "3e239e40b7b4b9beb2cf7f3ccc57f2388eb8b69bd1ba8ae888ef87ef6e0e2116",
-      "gitBlob": "209e3704dfa75022060c936bd3f3362fa3bbe254",
+      "bytes": 2219,
+      "sha256": "0fb37221ab2a9159714d38f1528898e82b9758b5750f244bbe2e575bb593a1de",
+      "gitBlob": "14c2402f3d8c81b39d75747d6eb892f343e6a903",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "agents/poteto-agent.md",
-      "bytes": 1316,
-      "sha256": "979f18abd000d185a0b4c41a2a4111c0910596a7f5c81cbb571885bc721b2bf7",
-      "gitBlob": "e1d2df2e8c3c4954b87ee1b29655c898bc7ee699",
+      "bytes": 1350,
+      "sha256": "369065b46c217a5898cb1a400652c3399449252f4d5dbf8937eb8d4922d3cf6b",
+      "gitBlob": "801b01c36067cdfb8bed8bc256bf9307fd7e22b1",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -68,9 +68,9 @@
     },
     {
       "path": "automations/benny/FOR_AGENTS.md",
-      "bytes": 7460,
-      "sha256": "a125e317dec1b8731fdc71f404c669f1127a73af932f7a7b8b8744a5542328a7",
-      "gitBlob": "e732156e9b88b463e4a40c0f51596bca4aedcdb4",
+      "bytes": 7446,
+      "sha256": "17d370bf1d97e12924a5b291fa183f2270c310836c3355617fcc97d65b0b2bd1",
+      "gitBlob": "04cb10f5a21dcc33e9c5238b13fb92049c15810b",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -84,9 +84,9 @@
     },
     {
       "path": "automations/benny/skills/reproduce-and-fix-issues/SKILL.md",
-      "bytes": 14238,
-      "sha256": "1363cc07343fe86aab42853b1bd4563288cbcbdf12f1c265b3b3b1afa25c09cb",
-      "gitBlob": "effa5f0a38d2cfe7d948a71ff51827e2e2017257",
+      "bytes": 14225,
+      "sha256": "809659da0bbd0303d2a42dbe380dd117ae06b6fa3e19e4a31832a2756ae841fe",
+      "gitBlob": "4217748c59f599c4763a0f436ad8a123f6ce3681",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -116,17 +116,17 @@
     },
     {
       "path": "automations/benny/skills/setup-benny/SKILL.md",
-      "bytes": 13992,
-      "sha256": "5a3cbe63360c9f6373b6cb6c79a1eaf7e0eba181bfaa1577e2e6431af3407282",
-      "gitBlob": "b05c26f4d4a39c16559f5ef2bbdd380adc923fda",
+      "bytes": 13984,
+      "sha256": "1b1298536804eef289718f497a42f48aec135c8f4175b03e5ecfa11075758c59",
+      "gitBlob": "8e65a6c8c6cafdf257148fb3c8a1699e02e12c07",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "automations/benny/skills/triage-issue-reports/SKILL.md",
-      "bytes": 10320,
-      "sha256": "216a758b8711e64d19a55e6032c496527daac6364d010611040f3c04ef1a448f",
-      "gitBlob": "d691672d00fb8f8f07fc17290d00ae49d1fd119b",
+      "bytes": 10307,
+      "sha256": "e88bb1ccc619f93d4b787bd9156fba5159f061c653fca00b6f08c65b6c77701a",
+      "gitBlob": "93c138d2378cff1cdc4f8a9c01e651eb627b626c",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -164,57 +164,57 @@
     },
     {
       "path": "docs/guide/01-setup.md",
-      "bytes": 5431,
-      "sha256": "384655bdecc713122ca69a485723c58462002a1d512415e94e48597d0dce2fa5",
-      "gitBlob": "2c2ef341357ea7c39c8b831ee8c8669b17e85475",
+      "bytes": 5601,
+      "sha256": "86f1343beb84df874b9f31b9ad53dc85852a68b004cd974fb37ee130f252de0c",
+      "gitBlob": "c5813550d4e8fa8a844a9dd557307c8f7c0e2891",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "docs/guide/02-poteto-mode.md",
-      "bytes": 7893,
-      "sha256": "d168829def6c410b1afd87d1a6eb297df385f89faa9b31260684074e9e4eb52a",
-      "gitBlob": "89c594b3eb4fe53ef4a6b12a93e29dfde0bd337a",
+      "bytes": 8678,
+      "sha256": "264e3127a8fdfa6e3e2ac64645ae81e4f5fb8a3e6f00d5f98f7ffc528c8da8ff",
+      "gitBlob": "665f935ca675f29dcec6afef5d88dd7c59599caa",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "docs/guide/03-understand.md",
-      "bytes": 5141,
-      "sha256": "1ac97cbad51c15c18b3aade8634d81c8bbe50d2b3135c75c113ddb2a6dcb7af0",
-      "gitBlob": "e26661f913e2ba31a0f043df3ede772461fd6a96",
+      "bytes": 5062,
+      "sha256": "4486cf55f20b1a351b25a06b2a19f6a7081d6af4748a4178946907c2b7861392",
+      "gitBlob": "ee23324b363908fce4c0cbbf6253a11773e6e42b",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "docs/guide/04-design.md",
-      "bytes": 8748,
-      "sha256": "2421f2793303a2cb02aabac5ecdc4bfafb5e68024a28123f4f134cc7df4a5211",
-      "gitBlob": "9da6470a919ca21ef3e4786e08c997b69b6c5255",
+      "bytes": 8553,
+      "sha256": "e41952810df24c07a21ad10ebc2674a3350a03d4961a273fb6f681de87150a13",
+      "gitBlob": "4c5ebc27ca7f6f9b481a9027a9e99b720b8aa999",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "docs/guide/05-build-and-clean.md",
-      "bytes": 5707,
-      "sha256": "1284e80595ae4f214dfa7c5c5f7758ff90a47b3273aa7b8142e51e574f5c5290",
-      "gitBlob": "dbadc3d41294ab2cc3cde04f96b861dd294e496e",
+      "bytes": 5720,
+      "sha256": "4a0538dc0e52632a8871be9957e8177adaca6f5fa254f0bbb31d30b921d0cd1c",
+      "gitBlob": "ce191d1150b567e96d5487de5af8b4132780b171",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "docs/guide/06-verify-and-ship.md",
-      "bytes": 13322,
-      "sha256": "3f761af6629969d1d7d957c6a2cdadb41f1c098c14d6bbe8c2a5d3855a4b4409",
-      "gitBlob": "ffcdc0d15815cf28c8f4db6230f6cba364436aea",
+      "bytes": 13331,
+      "sha256": "31ab46936950c78989a51cffaebf2e321858580d286a83d92a504528fce24d2d",
+      "gitBlob": "8ee5ca6c5b0043244a9f1795d09fb071d5f91908",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "docs/guide/07-overnight.md",
-      "bytes": 9547,
-      "sha256": "0ec096f152aaa744cb93e581cc6bd972aa32986d00c560e94a02bc1147e972fb",
-      "gitBlob": "17bae40b97fcbb7a41b9d6a7b0f6285445501477",
+      "bytes": 9506,
+      "sha256": "5bd1a4336b09947832d3b58afb22bcdfbe698ff76c1bdaab23af545f04cf8e60",
+      "gitBlob": "3f9ee8bdde67b1baa302f85e2ff0b395c05de7cc",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -228,17 +228,17 @@
     },
     {
       "path": "docs/guide/09-make-it-yours.md",
-      "bytes": 7972,
-      "sha256": "50642f7f894988f7c263700f46478e7aed7eb94a257683350d91a9a0d70dc141",
-      "gitBlob": "8d1c4b4f951bbb203ff1288e02ce91e8b6832a43",
+      "bytes": 7989,
+      "sha256": "4df83ef7dc44364921a9663c7d426a1b4d0acab6a0490ef1769257b51b74e65a",
+      "gitBlob": "92ed39b6ebf9637e70052de035330a890c0d729a",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "docs/guide/10-recipes-and-pitfalls.md",
-      "bytes": 8776,
-      "sha256": "784da0a2373e58123c4591b778909efc8d01b2b1f820b6029fa85a3fe2491fb4",
-      "gitBlob": "782394f891d0bcf7cdaafe2120f193261c641115",
+      "bytes": 8784,
+      "sha256": "287815da2cbebe9b867d4da7d0a3632f069a32b6481815be9d6cad43b12b5fbf",
+      "gitBlob": "3f339a80a99eac2b618f8deb30c3edfa8919432c",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -300,81 +300,57 @@
     },
     {
       "path": "docs/harness/claude-code.md",
-      "bytes": 5678,
-      "sha256": "c79e2283d3a83c6be3dd1cac33f9c074067c95e610ae6e0a16d9fdee84058927",
-      "gitBlob": "bf154e6464a6cca96a9627bbe10a628092e8c09e",
+      "bytes": 6020,
+      "sha256": "289a9127a3597d7b3fbbe10c40aea4aea3f15cd5361a75be43806a07b96f634f",
+      "gitBlob": "2a59bc80edf61649b22e05cfd07a25bc7f997994",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "plugin.json",
       "bytes": 619,
-      "sha256": "ebc3ee08ceff88b13521cabd714d92b972fbe9c5b77116f94872ee848b225b31",
-      "gitBlob": "14b42b7225231a2f01ab225df1d9d13839c6d616",
+      "sha256": "889ac708a47d28a16edd2ce39367968a359c990f9a79abe2e747be3028d333f2",
+      "gitBlob": "8e545265dc982a326e3e0ea9285220205a1ed03b",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/architect/SKILL.md",
-      "bytes": 5469,
-      "sha256": "31f8e97a52bfa5432edd61f68ade2a8632ef0bacbc2d2a6802d7a0e6821944ac",
-      "gitBlob": "88e23ca105b89e67f4085d0e676c40d4b170a623",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/architect/references/design-red-flags.md",
-      "bytes": 3009,
-      "sha256": "d0e639e4cc588ec865f930d3a4111faad60987ae36925917e319d7ceca7c69ce",
-      "gitBlob": "f8503c9595b289c607ff5088f82b21197edf94ec",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/architect/references/rationale-template.md",
-      "bytes": 3050,
-      "sha256": "0cedfccdc7b47fc881febd5a8293eecbc542c20f8df825639904a8102d2eb5d3",
-      "gitBlob": "a10f77f59510c532cd909faaf3bfeee5ffbfd588",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/architect/references/runner-prompt.md",
-      "bytes": 3092,
-      "sha256": "21dd5314aab778c5007228027a4591d97693fbec6ab86524037772b63f40948e",
-      "gitBlob": "b1ad21aef22e80d718c361787190b599eb359d6c",
+      "bytes": 722,
+      "sha256": "aea83d7aa109eb73402182701b14c289844663ad9c8f959fedbef2df66787ce0",
+      "gitBlob": "0c1a1338ff46497bf9086abab9dd9c44d244cd66",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/arena/SKILL.md",
-      "bytes": 5598,
-      "sha256": "d0adeca6c9b19d43d90ed8f0484f0ddd362f05006d628b8f4cc6c9b55fa4d2b3",
-      "gitBlob": "7580c3c9a7770d81b9dd7a537d9caa7362c04279",
+      "bytes": 4601,
+      "sha256": "24366948a9546dcb7dfc15a5cf7a4571edd917a8c1efef060b458a0fad608053",
+      "gitBlob": "e908a7c6221cdb06d381b4621e265745955d4b2d",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/automate-me/SKILL.md",
-      "bytes": 7297,
-      "sha256": "30b35f3628c4fd8c11af0ada06d14cdc3b28901810caca2480f627d4d21acfbe",
-      "gitBlob": "50971b894688b1e1923458996b89f2a9961feeb3",
+      "bytes": 7270,
+      "sha256": "ffdb2db6d56b29518f50837d4e5d9194034bb3a767d77eb76efe82351ab1489c",
+      "gitBlob": "d22dd320f0638ea7adc90cee58a3a0fa6e07201f",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/benchmark-checklist/SKILL.md",
-      "bytes": 5002,
-      "sha256": "ba109e96c8f6c1c391baccf19e5d11e14370df7b3f2605e1572cd565a6c0fca0",
-      "gitBlob": "e901d1fdbc9ffce53e94d6514be7d9a22e771a1a",
+      "bytes": 4967,
+      "sha256": "5efd79495e3eebf3b53814861330fe812458212958f8f009492e866c329161f6",
+      "gitBlob": "88546fa684c003625a13d61b975ced97b8fcb90e",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/blast-radius/SKILL.md",
-      "bytes": 3856,
-      "sha256": "2e10745b97f5862323dcda3b29ca60d56b5c3c98e37020085d26b48efbe0a436",
-      "gitBlob": "b296cce0d746260a53c16e3671cb05bacfe82daf",
+      "bytes": 3819,
+      "sha256": "4248d03e22365207d2e5f90c9542720f80a88a6b42fd542ef88dde3cf9f9223f",
+      "gitBlob": "1f5c95140597b8aa42fadf165e1aa0bca01639ff",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -436,33 +412,17 @@
     },
     {
       "path": "skills/figure-it-out/SKILL.md",
-      "bytes": 4111,
-      "sha256": "bdb23cdbd82a1e6af094b495691c832a6f7f3ab9706ba9edbeb664ef51a726e1",
-      "gitBlob": "0d04c2e69b75b22ff1a9a1d8ab339580a5fbbfed",
+      "bytes": 4084,
+      "sha256": "30693f2510b111128a6bae0d0ac35f97d972a30c0b84364dc87290b9fdc3b699",
+      "gitBlob": "625a53c4d8be54dcca071952859aeaa1e0ccff9c",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/how/SKILL.md",
-      "bytes": 2651,
-      "sha256": "08a00079bb15b4258874ac3ff62d4ca7e94350ffedb521d0fd296dc9dd21904e",
-      "gitBlob": "67edc340d4d8a9c7ab0b9e08c663e0e63b8d9125",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/how/references/explainer-prompt.md",
-      "bytes": 3085,
-      "sha256": "ddb89cebefc24e2b54517a331aedfe045b6971e101f45c71b8cef4cccff45bff",
-      "gitBlob": "3a36fb6736c5b74ac2774350841e332a019dec94",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/how/references/explorer-prompt.md",
-      "bytes": 1135,
-      "sha256": "6300128385ee940fd42ecb84b0e623435440a2dc283eae54ee4a52ba56947ba1",
-      "gitBlob": "724bacfc7df759865c0c29705bfee641e4c1aeca",
+      "bytes": 1207,
+      "sha256": "23d5cc79a449b9838242e7af5563aa8a4f0417bab136bbcc054b4bebc7284680",
+      "gitBlob": "dbddbecf2a911a5216c3a611f20bf95db809a938",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -524,17 +484,17 @@
     },
     {
       "path": "skills/no-comments/SKILL.md",
-      "bytes": 2693,
-      "sha256": "078ecfe224eafbb017f6476870612838bf6dbe38c0b697e12f0c887d0313f17e",
-      "gitBlob": "a07ce9dfc657bdf1b2bdf3f7619225e7faac091b",
+      "bytes": 2668,
+      "sha256": "054a46f2662c725add02d9e0440d8dcb4351f3bd0afcf797acc22a501b527b54",
+      "gitBlob": "1789564454c627cb8d4ee8580822d7e368cef122",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/poteto-help/SKILL.md",
-      "bytes": 15745,
-      "sha256": "768368881379d688c4e3bbdae55dd2d7874fde98a258324d3527de1bf09f9bd1",
-      "gitBlob": "a0604c9c4e63c7f798f19f33acd8a74ccb5b8531",
+      "bytes": 15648,
+      "sha256": "ea4b36ba83fa7027b9637ad7d926d9a62b4b630a4525304245ae66e1d44c8713",
+      "gitBlob": "11bc4e47429373201c4edd371c4fbcfe428c33ab",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -556,9 +516,9 @@
     },
     {
       "path": "skills/poteto-mode/SKILL.md",
-      "bytes": 21670,
-      "sha256": "ee1848c973a112026f09ba12ea7a13c1654006e7bf170d1c34bf5d5816bc439b",
-      "gitBlob": "2dd5e76fde228141d3fe78b0b09ca68456b49531",
+      "bytes": 11238,
+      "sha256": "7aa026dc1fad7db0ea1ff39171e6b768ee99d03a7f46d0b9cd38973511251d81",
+      "gitBlob": "82a1941713eb18905b93f7c5b2004664f6722898",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -572,97 +532,89 @@
     },
     {
       "path": "skills/poteto-mode/playbooks/autonomous-run.md",
-      "bytes": 2004,
-      "sha256": "e74323411b5a760ffa7393d908d07fed420c68f8dc2aed1267505eaeadf130f2",
-      "gitBlob": "af3bf11609a24020f678f859f13a65710ab67fbd",
+      "bytes": 1977,
+      "sha256": "613c7b3079779ecfa27e1fb41a082711b5a1207e720b87f75c3aaa9b25aac480",
+      "gitBlob": "853f9ecad2531610c4df1d8caf3621cb29240d6d",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/poteto-mode/playbooks/autopilot-full.md",
-      "bytes": 6701,
-      "sha256": "2da35982565c6cf1dbe25f7a05ccae28f7729389aefc6dbb3e010eb883abdd19",
-      "gitBlob": "bbc5b3751ad789cfbd92f8937a2e84de365509ad",
+      "bytes": 6832,
+      "sha256": "2a8856b7e11590f6faba87c11520e0a20f46c78dbfdaac5eceab48ea308bf787",
+      "gitBlob": "be91d5ac4108da00f1a9626d7af9892b2a2361eb",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/poteto-mode/playbooks/autopilot-stack.md",
-      "bytes": 877,
-      "sha256": "34de4bb101dd56524d8067c73bba5988ead6f93d3ab8f96ac13a6adcb43696cb",
-      "gitBlob": "819862c8fe7b756c8571eed410a30a09625673d9",
+      "bytes": 854,
+      "sha256": "3dc6961df12a74a917571c21de482b42939b728cb4879d1852c51fd9fbabd152",
+      "gitBlob": "2cca41205ce59089b2a61f9691e0f46c572a0e04",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/poteto-mode/playbooks/babysit.md",
-      "bytes": 7594,
-      "sha256": "d546a937ed800abe1d29aae8a689fb57212280fdde62fae1fc1dc7f2efd9d904",
-      "gitBlob": "14d5783d447ba3530d038c9dffa514f2492a54e0",
+      "bytes": 1798,
+      "sha256": "06fed1fa997c8899d7365fb0f21c0177084fcb8d0561841d2eca753660f63a85",
+      "gitBlob": "0685ac21d6a88edbc77d53dd2e5576ea2e3e6f8a",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/poteto-mode/playbooks/bug-fix.md",
-      "bytes": 2359,
-      "sha256": "66e26542dad131cfd7df80ac0cdf81ed4d85e7b5e3f0eb65b933888760c4831f",
-      "gitBlob": "b5de0bfa63add6ed38a38a8bd668cf36ac009c61",
+      "bytes": 2347,
+      "sha256": "eef68686ea0128d36979c39ce88f5cd5c248eb4e58f1ca3229692b9902961170",
+      "gitBlob": "0e9e734ed6e940a7ac512befb73f03bb7e6a150c",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/poteto-mode/playbooks/eval.md",
-      "bytes": 2628,
-      "sha256": "a93d449a908236afa6645179651844094b1547dbab4e484cffcdda630e4b90bf",
-      "gitBlob": "768a894e275b1e9b198e83ceb6b46964e3f9d6db",
+      "bytes": 2695,
+      "sha256": "369bfda8bf305fb57bf4cabada7862c41dc21f1dc0ad7993cfcd29d0a4d99a68",
+      "gitBlob": "5e5762500dec34b63219c9002161215fb45ec438",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/poteto-mode/playbooks/feature.md",
-      "bytes": 2870,
-      "sha256": "af8ce700b99953741cb547e34308fde0cf6b98ce67e1652c800d0deedf53aba1",
-      "gitBlob": "eb1040cb2631f3eeacd8f9f6469d7e97277f24ef",
+      "bytes": 2800,
+      "sha256": "beb7b527049eab12052deac8a32e6ee7f6cf26e7ebffb3c3f5d6cead1ec7df7e",
+      "gitBlob": "27d76a56eb074ed1d8910b289b318d1aa0b80c0a",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/poteto-mode/playbooks/hillclimb.md",
-      "bytes": 4507,
-      "sha256": "942c1565b75ad02a2cb6230dd7c1ebd87e19f59a00319ebac2b6616007bf018f",
-      "gitBlob": "e9cf267908a9737236b3a8a8a5a99fe9066f7554",
+      "bytes": 4466,
+      "sha256": "a1d71e026d648991646533539939641f33508d5a02340f5041482ddd58116216",
+      "gitBlob": "dbcff8f923eab39976bb2e34b89b328d4385e825",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/poteto-mode/playbooks/investigation.md",
-      "bytes": 928,
-      "sha256": "dc66bcf6af3a074fc7f67aa5e12b93ef571a4fb4d8e17f2f1af5ae5359f42e46",
-      "gitBlob": "cd119f04f23e0b7acb3f8cc5ba13ce4ab7aa6c7d",
+      "bytes": 920,
+      "sha256": "1009fdb6596a9c06cb93e224ec86bfb60226f2c603474c968a4f2c2983e96a69",
+      "gitBlob": "854d56f69388e24d0d9262cb6b545e1484873ca1",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/poteto-mode/playbooks/multi-phase-plan.md",
-      "bytes": 13418,
-      "sha256": "2b4fbb547e5ccfe46d1279d714eb0199d28e995f06bdc4eda4afbca9221fbbe6",
-      "gitBlob": "7101aa71dbc08f2b84baa227a7bd589f800f13e8",
+      "bytes": 1539,
+      "sha256": "98e0ed1acc5410fd23ed52cc399346c7c3f83f9f6f7068f8cc52d95ff84ab653",
+      "gitBlob": "8ddcfc7aec9ab5fc5962b1037d58880e09ca7307",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/poteto-mode/playbooks/opening-a-pr.md",
-      "bytes": 5621,
-      "sha256": "b22b7ad7cd102b99d334f4399ae1dba78e0aaf4bee2d5241fda71753c7ce48f9",
-      "gitBlob": "4a92c501f184ea24392d59a9889ce2f08e8e9201",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/poteto-mode/playbooks/orchestrate.md",
-      "bytes": 4585,
-      "sha256": "dfd7e53e7ef844ae11394672b2f8e22ced47b977ff6e947fef837953cc95bb86",
-      "gitBlob": "b6e5f5661a1e6b4778845de53f331cee3486905b",
+      "bytes": 845,
+      "sha256": "a14cf04833cd6a3eb899fb8814759c937294d0faa3da1ef09d568f45002026b4",
+      "gitBlob": "e7367ed4cc37c48caafcc1b20d1a66146e22976c",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -676,9 +628,9 @@
     },
     {
       "path": "skills/poteto-mode/playbooks/perf-issue.md",
-      "bytes": 1550,
-      "sha256": "c12aa2f82de7651a11676a3d5fea168f539b7f0faaa3a501d279255dd2a469c8",
-      "gitBlob": "46dcc9963366992016dfb1d59ccaae977930f982",
+      "bytes": 1539,
+      "sha256": "0eb3130e34798cdc0971eb1b3582856cb81023ccab0abeb64301458660be15a1",
+      "gitBlob": "f5264c29516b7c6b63369369f58e07c8db5c0773",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -692,41 +644,41 @@
     },
     {
       "path": "skills/poteto-mode/playbooks/refactoring.md",
-      "bytes": 3315,
-      "sha256": "0f5dd38113379ea8cf61e2182eca0a7478eea9a869eb40c2dddab3335aeca197",
-      "gitBlob": "c04b07eeb8b8fa651d080729363466ab73d2fe40",
+      "bytes": 3243,
+      "sha256": "f11ff3c3ff0ea09d3ce2db0a3c11be3a3c11c279c04b83324723d0e0f984755b",
+      "gitBlob": "d4db06bb057f7b8a7df68d90896d9078a0656938",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/poteto-mode/playbooks/runtime-forensics.md",
-      "bytes": 1314,
-      "sha256": "3463372b578c28f27c236f2627f09b5c5b1e85e86db7399fb984f3892fb450f5",
-      "gitBlob": "6bf64240d1a890df290b98c632ad374d20ca9fd4",
+      "bytes": 1287,
+      "sha256": "79634d9bbc1a6fef3fa5c852c1c723d525f7fab45568e9637121e4afc058405f",
+      "gitBlob": "8364ce4f1e7b0fd006f06c4bd0f70f68a902cdaf",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/poteto-mode/playbooks/session-pickup.md",
-      "bytes": 1782,
-      "sha256": "d194f2a7ef392c1598ef3f0e3b561370ca25c2c7a78308007af4aa46ada8ee12",
-      "gitBlob": "876b1433828ccc7c874123cdf300240abb285dd9",
+      "bytes": 1755,
+      "sha256": "15a6b61eeb89e2dd66ab8254f7c6807694a06eb103342983a7620f10c942ecf9",
+      "gitBlob": "fcde2b226265e3597b9ca8681864aa7e0868e464",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/poteto-mode/playbooks/shipping.md",
-      "bytes": 4387,
-      "sha256": "bf56339bdf7e0223bcff5abf4e8599e3f5b547b3fcc3b4ce9475e6e7dda14a9f",
-      "gitBlob": "0a0c3cfde8948e3aa8ee80c6f3f9ce7e3e64fcba",
+      "bytes": 4428,
+      "sha256": "486a6211859eeacfc9a85c7a9d2632b7dddecad189a6b2551212ef274ef1d85c",
+      "gitBlob": "8f7e7b9ffbfce6eb81bd0a5eb363a086188d4223",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/poteto-mode/playbooks/trace-forensics.md",
-      "bytes": 1867,
-      "sha256": "ef0bbf79856a4ae1a8993d54c1a1da159cb97623941b652c0069cf75a017e0f5",
-      "gitBlob": "bf1b003786503623d91ca173fc97a6e54eee3acf",
+      "bytes": 1840,
+      "sha256": "a2d5e20b544835755407b9bdd945e2b595d2e5f826b44c438cbadf92e7efd797",
+      "gitBlob": "2aec6f16451cc939348ac65fb90aaa77d431cefa",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -740,9 +692,9 @@
     },
     {
       "path": "skills/poteto-mode/playbooks/worktree-cleanup.md",
-      "bytes": 2947,
-      "sha256": "be04ae0afe19d4a4da5bcc4e94455f68dbebd1cda6eb0f456ca0d358ecf76c00",
-      "gitBlob": "45e1af693cc40d0271249a0e98f15bfc815af615",
+      "bytes": 2920,
+      "sha256": "2d4d3dcc9e4ddff4770c5f2a254c7915e6bbed968861cfa0c3c45bd04f99b3a5",
+      "gitBlob": "5ea9079b61ffc258aa713eb571eda7c2932bd81c",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -771,26 +723,10 @@
       "mode": "0o644"
     },
     {
-      "path": "skills/poteto-mode/scripts/check-plan.mjs",
-      "bytes": 8179,
-      "sha256": "e3d4e9ca638c6fb4a2b52c434c17c7af30da4fdd44605ccfe9906f82fe37b555",
-      "gitBlob": "c3ddc398997d29d3c97a414e5c2b37172b901254",
-      "gitMode": "100755",
-      "mode": "0o755"
-    },
-    {
-      "path": "skills/poteto-mode/scripts/check-plan.test.ts",
-      "bytes": 3876,
-      "sha256": "848d321f2b76299d1b2d7bb46c929dbaebef08ca4ba8669dbe09d1d5c86f96e2",
-      "gitBlob": "cd1debfa31579068dc41b8657b7de3b341be29a0",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
       "path": "skills/poteto-mode/scripts/package.json",
-      "bytes": 366,
-      "sha256": "c9db6bb9362c6e319e395b358b113ebc72ab06b6c5e3a095093f6ebfdafe1c57",
-      "gitBlob": "c8839d74d9be87dc78b3af0bc6f68f935b4ecc25",
+      "bytes": 347,
+      "sha256": "0b7aa62edc524bf9d3f735b17f10ab7fea22797b80b7edc4a91620a570332d13",
+      "gitBlob": "b79dbf4b5cc4b42de781d70899545de0e83da2c1",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -899,26 +835,34 @@
       "mode": "0o755"
     },
     {
+      "path": "skills/poteto-mode/worker.md",
+      "bytes": 1352,
+      "sha256": "d051060527ab1649fb1e69d1e7d416950264f9955c3de3635c0d63569f1b90d8",
+      "gitBlob": "213fd63a4a03acf6ddb8a72429f6032b31f9b746",
+      "gitMode": "100644",
+      "mode": "0o644"
+    },
+    {
       "path": "skills/principle-attack-the-premise/SKILL.md",
-      "bytes": 1916,
-      "sha256": "6a932884daad4aa189e9b5d1665226bbc75621d4d2a398fd4003bebd382f4599",
-      "gitBlob": "e9a6d499606992edd9963b80f8f8f57feaccb221",
+      "bytes": 958,
+      "sha256": "831e916c540f4b6b720b7472aeea6e6ef93996655e36cc2517221f6f2081b480",
+      "gitBlob": "5ee25b02e701ca3e304122248a412d2372ab097c",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/principle-boundary-discipline/SKILL.md",
-      "bytes": 1883,
-      "sha256": "62ac2862c2caa22dd14531f51c9c6bb445ceb198ca98a687e25b4d47c1f10a28",
-      "gitBlob": "dfe9a6fb0e5acd6ae43a41437ee0951adfe839cb",
+      "bytes": 911,
+      "sha256": "c02c26cca3906bfd57829535f8fa7ee9e00df037b4dbb24e5f85ec9e12710b48",
+      "gitBlob": "95b2209ce7d15ddbca7c2bf6ef3626ffdc8d595e",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/principle-build-the-lever/SKILL.md",
-      "bytes": 2386,
-      "sha256": "3434b0ad0c640c6f1d7960be7a8986c3bcdc14e26060360dec29903df60074ff",
-      "gitBlob": "cbf003850489d95fea78e64198fd972c35b1aad3",
+      "bytes": 1127,
+      "sha256": "753d81cf9ca2a4e9d1f057429f0c63c9c622e6022dd877ec97ec15f442076aac",
+      "gitBlob": "8f9b5a931b10839ad5ef71ce43d5411c2c7a1f6b",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -948,25 +892,25 @@
     },
     {
       "path": "skills/principle-explain-the-number/SKILL.md",
-      "bytes": 1922,
-      "sha256": "3c84fbf9a7d9842abcfcd134010782b32092ac3d3fb4aaf9ed5732dca83aa58c",
-      "gitBlob": "3948ad34092437918f366e2cbb270e9ae31977fb",
+      "bytes": 1200,
+      "sha256": "e6a3f00991f4949cf18a0b5c77dd3126ca4402b8553f88c9c7905e577512676e",
+      "gitBlob": "7ff00fcf8805872cfb500308ed2bdf5fdd5d6b8b",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/principle-fix-root-causes/SKILL.md",
-      "bytes": 1821,
-      "sha256": "8df3c8c3fe57eb0055a5c8efab8ab144557fdf301da70b1cdc77a3a3ef3f3052",
-      "gitBlob": "14fc189fa1ec3fb1614b0a3c75557f92943d8f13",
+      "bytes": 1060,
+      "sha256": "79afd7e67d8951203231f6f1ccfc7b4a1f30d8d6cdb68e92755c80012414dbeb",
+      "gitBlob": "b5e41168eb5944f583cf1d225e39552a48473dfe",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/principle-foundational-thinking/SKILL.md",
-      "bytes": 1530,
-      "sha256": "864b827e8199d946ce58beca0f89c4ed4099ed6e426fb698a3aaa45de2a9eea2",
-      "gitBlob": "19cc6c0eaa6fcbc2863fb73d1d25ca196c6a46e0",
+      "bytes": 807,
+      "sha256": "5c63eecf4b83ea5a99eda7a95a96cac0929d2dce7393d7089c83917bc12cf820",
+      "gitBlob": "4571b23e34a5037d44c152d966e37650450c9724",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -988,9 +932,9 @@
     },
     {
       "path": "skills/principle-make-operations-idempotent/SKILL.md",
-      "bytes": 1809,
-      "sha256": "7aa9327cf1f1aa057e95d47a0a78bd88a8f9d556b608866fee939d455a53a019",
-      "gitBlob": "c93f323d694a4d310515ea27165a093d399bc55e",
+      "bytes": 1052,
+      "sha256": "76ad0a99b6ff2a05a159accfeee48412d62f62774eb8d05bbff26a1f3aa3eab5",
+      "gitBlob": "7c61fe4b203bfae1de7db570af4c57fd0ba0a3d3",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -1004,17 +948,17 @@
     },
     {
       "path": "skills/principle-minimize-reader-load/SKILL.md",
-      "bytes": 1996,
-      "sha256": "1ea2b7fef2391cae5844c4efdbd59031f775e8a52d06b7495d707229a200dcca",
-      "gitBlob": "628999088c5d05c1c546b3a3ca89da553cd3f3b2",
+      "bytes": 1004,
+      "sha256": "22d27deffb0a3726858d0d4b02d71acd4a3eb4d44e218bc89b66e49dc9823937",
+      "gitBlob": "19dd4876d6e92c04caa2729d37ac87ac126d20ed",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/principle-model-the-domain/SKILL.md",
-      "bytes": 1858,
-      "sha256": "52c0d85e0c3827c41c18299b642657d7b47eaf77b7b31609e42e0df42b84c75f",
-      "gitBlob": "09b7c739955facf03f08f66e1e329745d2f8880e",
+      "bytes": 1035,
+      "sha256": "97c6214dc6a18b93177dda6429185a8640878b36ddee6ec9400c23a0eb9be2d8",
+      "gitBlob": "88ba012f47bd51b2db0758c657610d56f871e1ba",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -1036,9 +980,9 @@
     },
     {
       "path": "skills/principle-prove-it-works/SKILL.md",
-      "bytes": 1371,
-      "sha256": "ec79a15025bac8d33d62011c54f3b612733fd2a024e623b531b3637aa75070e2",
-      "gitBlob": "5dc14a3b06f9d579e5c17cd8a7242f432ddb3125",
+      "bytes": 768,
+      "sha256": "3d6c482e341974cfcb8d19ebf66fb1d4274d8673af35e36d3c231a6aa9e03f25",
+      "gitBlob": "1c293b3c3ad0f7cb021858b17e7588d30a0a1acb",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -1052,17 +996,17 @@
     },
     {
       "path": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
-      "bytes": 1565,
-      "sha256": "05294b40448e927c5da1c7b6f5c6b9fed3744637e3833d2d948b9154a9dd00bb",
-      "gitBlob": "ff93b4a2032c08e2232992a9a24f2891ee14e58f",
+      "bytes": 947,
+      "sha256": "2e5625d686b657e0b607c329fd8043bf50261b808239308fe4c6776e2817e95a",
+      "gitBlob": "6a4c3b876b694097a12003996588f557d2b55d0e",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/principle-sequence-verifiable-units/SKILL.md",
-      "bytes": 1705,
-      "sha256": "2ccbbacc56ace5afdfb8670cef19d7bd009fb2a0033b9a741cbdf2b6baf72187",
-      "gitBlob": "986371260ebccd9a5a6818c9561e88c1d270d0ee",
+      "bytes": 883,
+      "sha256": "ab0cc331cf317c07bb0ed6dd13ee9f618338b36e4e851521977bc5c4a8d429e1",
+      "gitBlob": "3998185a29f287f6f30f0909c98ac4e2af5ddb97",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -1076,89 +1020,65 @@
     },
     {
       "path": "skills/principle-test-behavior-not-implementation/SKILL.md",
-      "bytes": 2614,
-      "sha256": "f7223698623b6a26fea49c751e466b38e6691b1f32ce841d3983e7ffbe2b74a6",
-      "gitBlob": "78c9389bfe707d6d56485ade32c59150958228f9",
+      "bytes": 1408,
+      "sha256": "42afc1a2c7176363b6410cfde06a9fd3e96f5022ba86bdb8de4838ad65c2442d",
+      "gitBlob": "094b9427aa64294afd64d83e9495a5ee303631e0",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/principle-type-system-discipline/SKILL.md",
-      "bytes": 1557,
-      "sha256": "5cdaf79785e3c12b2592b9469ee8c272143eb86ab7a18d8382197cea5fd30106",
-      "gitBlob": "9fa08b0b17d536ce751fffa90134be8fb03699c7",
+      "bytes": 1036,
+      "sha256": "9cd1ce345bc9d666c73c64c89c89164217b659aa4c4dde5600cbbe6f6e775461",
+      "gitBlob": "852aab0340246c0d0dfd59ea6be962ce40a31272",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/recall/SKILL.md",
-      "bytes": 5345,
-      "sha256": "b0ceb996259c3404532f61e4b010df4e3d80d7ddbed85b3c302895723eb62a89",
-      "gitBlob": "cd8cc20790d90579e632626fe6db2b1fff593eea",
+      "bytes": 5176,
+      "sha256": "1f4eda450650a7bd3948f44489a94f6c692f6a14ab9ce56ab9ed6f60c50e2258",
+      "gitBlob": "a4ce69d2516715d7205867072d3e00d399fb3419",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/reflect/SKILL.md",
-      "bytes": 4995,
-      "sha256": "9648df23cabaae99b78ed59cd93b6f35ebbf02105d228e3d0b5c3a3b3419d753",
-      "gitBlob": "9bb153bd2121e49d73a7af7d55ef372079889e62",
+      "bytes": 1396,
+      "sha256": "6f6952f91514dc86257830da93a446c732a1af906f6acd5e5783dc587a29031e",
+      "gitBlob": "e7bcc3aa18174a4103fdafdf947c8098cc0d8e16",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
-      "path": "skills/reflect/references/divergent-reviewer.md",
-      "bytes": 3668,
-      "sha256": "f6030d88e20e906ef5e2d9ba44cb013ce610c49c2fe2ef74c377d32e0dc9e939",
-      "gitBlob": "1e070a2a3754f4dc0ddbaec4450a56179b81c92f",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/reflect/references/judgment-reviewer.md",
-      "bytes": 3107,
-      "sha256": "38f917619fbf346062d643e0ad6b12fc952d58678dfcbbf42ffcf6d8b9c08307",
-      "gitBlob": "61d15d76fff852eb573b551bc1317d79ed5a2e5f",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/reflect/references/synthesizer.md",
-      "bytes": 4141,
-      "sha256": "6af816963de74d1a1aef4070273c1ff533d2072732e488e159ddc0b299fec3cd",
-      "gitBlob": "1a090d86134987719ddb418023020c2ef58a6dae",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/reflect/references/tooling-reviewer.md",
-      "bytes": 4448,
-      "sha256": "f81b8697e7366fbbc18feba52c6e3253a101f751091364ebc4396a1d9b5753b4",
-      "gitBlob": "a839db4318798c51539c319cb90387ce02557225",
+      "path": "skills/reframe/SKILL.md",
+      "bytes": 1330,
+      "sha256": "1e2e8a11da838c9169dae6fb71257041cf4e91d58862d1629354648b9bd458f3",
+      "gitBlob": "57a219851a939cfb1ee46ed74b20a5196a983539",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/setup-pstack/SKILL.md",
-      "bytes": 6387,
-      "sha256": "df8ad3638a4dca31fb4b43d58056f0299f23ad0530614166d55ef989062b41ec",
-      "gitBlob": "91f1127f8b14415fef9698b02a64d3d0bdef4f54",
+      "bytes": 8751,
+      "sha256": "9347e6a17d41c92fd9d57e689c63d81defbd63df18dbcd5e9858ab03de5994ea",
+      "gitBlob": "7358536071ed21b257da26adc1aec452c3d46466",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/sharpen/SKILL.md",
-      "bytes": 661,
-      "sha256": "563dfc460c605d311e650726288e2f1cbd61eab817db178d6e7e29643e07e7a2",
-      "gitBlob": "5b4a7b104e709f8cded1726541be42431c334164",
+      "bytes": 816,
+      "sha256": "aac4f8e6a1ffd70e3763314db37d3c2eb0cfea08bc63e98907aca6dae0343031",
+      "gitBlob": "2a03402b704012a626e9351b4db9c05cfd3afd20",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/show-me-your-work/SKILL.md",
-      "bytes": 6551,
-      "sha256": "920a8217cbb62f92a2222fb81fc9eab17ecd554a0277e444a95a927195139bd1",
-      "gitBlob": "ada1bba1e51356de0e0d4da1d13ba5a56ba9c7cb",
+      "bytes": 6522,
+      "sha256": "ec29326ac20515f2941198205bec615320a55b21659692e19650530dbf217bde",
+      "gitBlob": "bf64d5de06efce56152c4a6030a084213c69b228",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -1180,9 +1100,9 @@
     },
     {
       "path": "skills/statechart/SKILL.md",
-      "bytes": 9100,
-      "sha256": "010b7b4532406739b1c3a426d1a45f02bb618a42561fc96b3976e064a7f8384d",
-      "gitBlob": "f5a64a8db4b8a5957ac5e76e051b1823cecd4d5e",
+      "bytes": 9311,
+      "sha256": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e",
+      "gitBlob": "18d653a810dfbb3ea35a6ed88bcfe8cb84f0a893",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -1204,9 +1124,9 @@
     },
     {
       "path": "skills/statechart/scripts/backends/mermaid.ts",
-      "bytes": 7437,
-      "sha256": "75704b2704a9399a39479ff704a580d5b9a1d0fede01fe771df28bf799b434b6",
-      "gitBlob": "327220cad69baa1d4fa5aa1cfe03f3cf9e13c133",
+      "bytes": 9170,
+      "sha256": "ce293d34ce3928d93329bd6d1a889d5722620008dae4339add79ef226c3f9b88",
+      "gitBlob": "21ad39cb1efe72e4507df5c7599f32596612545f",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -1236,9 +1156,9 @@
     },
     {
       "path": "skills/statechart/scripts/frontends/dot.ts",
-      "bytes": 2484,
-      "sha256": "4eef9ec848557dcd01ca8dbbec75b71c0653c1b73583108bafbb6f559f6d677b",
-      "gitBlob": "003dfc89d4925c6aed3e59073b6a9414da78117b",
+      "bytes": 2596,
+      "sha256": "cd2e681ff58c759ddeaa17c2f3d4af1f0c3e71273566be555187b5d0e7767dac",
+      "gitBlob": "09d5481e70d9cf911dc16ddf655c91c197ff1fac",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -1303,6 +1223,22 @@
       "bytes": 15141,
       "sha256": "5602beca4e4ac08421cfa07e4da989f0e75439f1d136cc923226909e771dc7ff",
       "gitBlob": "80fd403fe3c231b0986f239ba8c74a60b52c05f7",
+      "gitMode": "100644",
+      "mode": "0o644"
+    },
+    {
+      "path": "skills/statechart/scripts/janitor.ts",
+      "bytes": 549,
+      "sha256": "defac41e4cbfca3044c5078c544a0667f857a610c500c5ec96cb3bfaeec7120b",
+      "gitBlob": "5e69fb316c9e6bd4bc1de68781b43c345381188b",
+      "gitMode": "100644",
+      "mode": "0o644"
+    },
+    {
+      "path": "skills/statechart/scripts/kill.ts",
+      "bytes": 421,
+      "sha256": "058df69d1184029e55d7e81b4fd37a6dc8557c9208979fb7032482d5ab0db448",
+      "gitBlob": "014d7c35049a8786359264cb4489c0c5e0a7ff1d",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -1388,9 +1324,9 @@
     },
     {
       "path": "skills/statechart/scripts/run.ts",
-      "bytes": 17319,
-      "sha256": "f330e0a3b0a9f8181c2e52252c4a47db3f0a64f79a7cca5490263e33a5f13c72",
-      "gitBlob": "4efd368e5bcd0b4ef7cf8d8cfd1e511483c720aa",
+      "bytes": 17946,
+      "sha256": "fb6ec4a1835a15e6e72df28bb932b8df5a4c04c5de6f9c270fd63ff5cd148dc7",
+      "gitBlob": "45e13dcb4d4ee41d4437ed64e3177fe1a412ae56",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -1404,9 +1340,9 @@
     },
     {
       "path": "skills/statechart/scripts/statechart.ts",
-      "bytes": 6044,
-      "sha256": "1c653f05d0cd0f3298455701f36e3d7d1f837f93e6e642f7c20afb5d613c2d12",
-      "gitBlob": "4e2967e680895875d7d5352bfe997a4c08c2d1fc",
+      "bytes": 6337,
+      "sha256": "5d5feff7d78204c828a8e30d531d23419234a81a7149dc3e48efb08dd770d6c1",
+      "gitBlob": "43ee983edfa7b1fa76ddab07e0e99cba897373b9",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -1420,9 +1356,9 @@
     },
     {
       "path": "skills/statechart/scripts/test/chart.test.ts",
-      "bytes": 39702,
-      "sha256": "3f9022fcc981d17f58b5e7a9302e766241f81a477bda70c3e621d7a1d95f19c1",
-      "gitBlob": "ef220432d79345fc5fa36210cef6c6ae7468fb4e",
+      "bytes": 41034,
+      "sha256": "e5c4bb0dcb9bcb570066d427ee768b2eb01aea87aa3bd9136c8e92459f513ae4",
+      "gitBlob": "95ba9e86ba3f40fbe30b0a926f43bef082137af3",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -1452,9 +1388,9 @@
     },
     {
       "path": "skills/statechart/scripts/test/cli.test.ts",
-      "bytes": 50337,
-      "sha256": "8a3b028dafe2065029a66242f7a3832d18058e772a0dfc1b2c170511ffee8e07",
-      "gitBlob": "97b71c30c228eafd55f599375f16be4f656f20e5",
+      "bytes": 51410,
+      "sha256": "7201a0eece44078a27f85880e2118c69bbfa072fbb9770af1db64442f03970a7",
+      "gitBlob": "ee80722d6fdbb1e3c091c0c9f6f981636f61a264",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -1468,9 +1404,9 @@
     },
     {
       "path": "skills/statechart/scripts/test/corpus.test.ts",
-      "bytes": 12763,
-      "sha256": "5686aa487dfec3e0a06b3c15390dbc3ab5953ced532c5eee7d5c5e2f54f492c7",
-      "gitBlob": "8934373187b213d9be5ef6011db1893cbb8b037f",
+      "bytes": 14042,
+      "sha256": "b280d27ca7c33bb9a8df2fbbd6d59c5b8c41e3ceaad0c7c73fba4ce9af85824b",
+      "gitBlob": "90a4104e9b24d3f6144fae69a8ac42ea5251299b",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -3236,9 +3172,9 @@
     },
     {
       "path": "skills/statechart/scripts/test/corpus/Login/chart.mmd",
-      "bytes": 735,
-      "sha256": "6cfda25977c467c106f9fb7f5602960bdd40919ac9294994ccd3bb33346faf35",
-      "gitBlob": "9733b21cc2ad5f8c4c30ac74bb77b86a4426513f",
+      "bytes": 750,
+      "sha256": "2aba56af645f56e371a87c22908e110ab259bed055a979d348220209d89b9862",
+      "gitBlob": "547bd3e604b8f7ec7422a1c3006b4d70428f34e4",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -4331,6 +4267,14 @@
       "mode": "0o644"
     },
     {
+      "path": "skills/statechart/scripts/test/drawn.ts",
+      "bytes": 980,
+      "sha256": "369ac67009b9ddfa19e080b9f99e2eeb59fc3616c2b374a92b5b1e653df55919",
+      "gitBlob": "1290403c9f1a30f8832f8fbf2635482486ffb8f9",
+      "gitMode": "100644",
+      "mode": "0o644"
+    },
+    {
       "path": "skills/statechart/scripts/test/grid/Grid.cfg",
       "bytes": 40,
       "sha256": "41d15a4d5bef6385c00b30f2126204e74a779d835d37f1ea73669afcfb579ef5",
@@ -4364,17 +4308,17 @@
     },
     {
       "path": "skills/statechart/scripts/test/labels.ts",
-      "bytes": 19769,
-      "sha256": "5a884161428fc00229d9a0e896001df4b262b56a441b6b3d66d1b59b06050650",
-      "gitBlob": "a3d149984e53558e8b6a59dd994cdbd28487aa2e",
+      "bytes": 19980,
+      "sha256": "12c8403517b423ea7af0ed5c5d788ff872f9ba127ca11555ae128076a27a83ca",
+      "gitBlob": "82497246cf25f2f11892c1ecca2a7a33cf36ef75",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/statechart/scripts/test/messages.test.ts",
-      "bytes": 7763,
-      "sha256": "e7ca0ea446907074452df5388719598bb297d7f8ee50145b8b8f2a41c0c4c92f",
-      "gitBlob": "61af006968a6e9c2dc359c8b5859a1238b9e56cb",
+      "bytes": 8468,
+      "sha256": "70dc23d0a9c76e9949f052c8f426d35463a1416aca2457d09de544654d0f5721",
+      "gitBlob": "4e0d3c358809a2c3b17a171b3e4601f3f2790992",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -4396,9 +4340,9 @@
     },
     {
       "path": "skills/statechart/scripts/test/render.test.ts",
-      "bytes": 3257,
-      "sha256": "9cb369e5f4c464ca540ccc3de4fdd76670b84e54f06955ccb46908826579ac23",
-      "gitBlob": "5309a92648b950554381f5adecacac161bee3e28",
+      "bytes": 5684,
+      "sha256": "717d36625f0ed5edb5086b9bf1993b79801700f9889b58aa7faa38e3fa0d50a2",
+      "gitBlob": "57ff41e926875b65a455e0694c743a5c3562c4d5",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -4436,9 +4380,9 @@
     },
     {
       "path": "skills/swarm/SKILL.md",
-      "bytes": 2739,
-      "sha256": "fea6bfbbf21e067a4e2d2ebab034bc3af508118e9df1abc9d2ba040d58a6df3a",
-      "gitBlob": "9cd32247b4f381bb020cbbf0fc546ba71407d558",
+      "bytes": 2718,
+      "sha256": "8558089df5320e4ddf61126ca3d638404341584c8307dd6d20f8984e5ae3bbd1",
+      "gitBlob": "cf1deb77e2c7b83f9bda0551430ea166bf062977",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -4452,17 +4396,17 @@
     },
     {
       "path": "skills/teach/SKILL.md",
-      "bytes": 5623,
-      "sha256": "bd286e5a6290673be2cd28aef7af2ec7f1fb138e6bce156ea657368c7e7fc8a4",
-      "gitBlob": "25369f3f554ed6b5826340ae3eee688fac0bda80",
+      "bytes": 5370,
+      "sha256": "2c17f3c0a79536ca2fa3c20983def027ffd8abb4063d9bb3c97778b77557600d",
+      "gitBlob": "6146b65c4543af52c2693e844fc0ac4e4c010fae",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/technical-writing/SKILL.md",
-      "bytes": 9093,
-      "sha256": "61fe9c424a798ebf36ad94941f87be049cb8827bdf86d21474a0dde37b513c43",
-      "gitBlob": "3e6d26109376cd66439c87ed48b4033df8d78a3a",
+      "bytes": 4437,
+      "sha256": "0a620885599cdde5a0a31fa39878144c10f61c894b56bf4a9ff779496e718b14",
+      "gitBlob": "6f53776d935064370738bebe79f9fc8f39987ade",
       "gitMode": "100644",
       "mode": "0o644"
     },
@@ -4484,113 +4428,17 @@
     },
     {
       "path": "skills/unslop/SKILL.md",
-      "bytes": 5827,
-      "sha256": "ccab208e315ce05e2fab8eeee2f7879f1289b5c6844840b2d307adf31c79144f",
-      "gitBlob": "97f5b6412148fa5b2a2fe478836fe8923ffa5cbb",
+      "bytes": 2380,
+      "sha256": "2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0",
+      "gitBlob": "583fe48499c8f8f71bd2deef4228d1f0129c03c7",
       "gitMode": "100644",
       "mode": "0o644"
     },
     {
       "path": "skills/why/SKILL.md",
-      "bytes": 8903,
-      "sha256": "144d42e7712723d763e607bc0a969e5f1cdf83ec7228519d87677cc534571bed",
-      "gitBlob": "b5fe93f8b78f58b06e0bf245a6b5b8faae4300e8",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/why/references/epistemics.md",
-      "bytes": 6736,
-      "sha256": "d54a2361b2d5973bc3fe2edf62f446d87935974d4b40d47f23b9529f956ca758",
-      "gitBlob": "b18abf41dfa245ee55e94f1b3a80c0b750eb10cf",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/why/references/investigator-prompt.md",
-      "bytes": 5554,
-      "sha256": "c44afba186f899094f3694e6c9d6de5d14ff7c4ce28b787a9f50fc789c9a7fc3",
-      "gitBlob": "e1c2bbf52197ff600ba6e4552439e630687b7ae2",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/why/references/source-playbook.md",
-      "bytes": 1363,
-      "sha256": "9ae9dcb9d09111c9facc68510331c5aba4aed9b1b057314ff1fc0e166ad3993a",
-      "gitBlob": "aa3d877cd539763ff05e266ae0a02dd811441e2b",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/why/references/sources/code-archaeology.md",
-      "bytes": 1440,
-      "sha256": "a4a3970e9db448054aed676f3f7feeee667b4b69f0bd57c8fd72b751be687cc7",
-      "gitBlob": "e3555f809da0a5654ceefe7d2c20080397c03506",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/why/references/sources/databricks.md",
-      "bytes": 6994,
-      "sha256": "236ede7aab6454662a992db088a5393537a5233a4c26719c93188f9e174488f6",
-      "gitBlob": "2770763ff5d0d1ad004abcc9a0138c9537ad1978",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/why/references/sources/datadog.md",
-      "bytes": 4971,
-      "sha256": "b139faac5dc11b8f26c8255dce6033c1a6ac143b038d3dd103f2034c5dbec9cd",
-      "gitBlob": "536466ddd8ae6543836abb84bdf1efd8e43089ba",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/why/references/sources/incident-postmortem.md",
-      "bytes": 372,
-      "sha256": "bf2661f1a81c37700884a45b77d6289be0c802b065febced31990e6564510839",
-      "gitBlob": "e7397e7ef374bee3b7f0018ac8e5ddd4322bab12",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/why/references/sources/linear.md",
-      "bytes": 2996,
-      "sha256": "01304e7f1badfcfb78babbb0edcadeb3cc8dd3f713793420cdff24ba190f907c",
-      "gitBlob": "899c643c078f322afe6ae0ef78a007f8ffd356c1",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/why/references/sources/notion.md",
-      "bytes": 2853,
-      "sha256": "3bcfa695c49dfad4ac036d5d7181c12585f55ac04f1936198d16ab75a2788997",
-      "gitBlob": "d16230a4105fd1dacf870da0950a38faeb9381e6",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/why/references/sources/sentry.md",
-      "bytes": 2089,
-      "sha256": "2d4f83048eac1df530b399e2aed75dd7c9c18577b7665420aaeb96d0ceb0b702",
-      "gitBlob": "8200fd9f3abbb7fca76d0079663502b33524bd09",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/why/references/sources/slack.md",
-      "bytes": 1336,
-      "sha256": "3bc6309f5c7b26ace3b919dbd7f7b048861dd2020f910fe24f656cc74b3b661c",
-      "gitBlob": "cadd5618a349adc5eb1dce6fddde38e7221e00fd",
-      "gitMode": "100644",
-      "mode": "0o644"
-    },
-    {
-      "path": "skills/why/references/synthesizer-prompt.md",
-      "bytes": 7146,
-      "sha256": "11c62671aa7b7a6e3d36929ffe2b59bf95e6ca664eee4d93e6ee527dd3390ddb",
-      "gitBlob": "287a350c925c28b44f0e0dc687bb09a843e11100",
+      "bytes": 551,
+      "sha256": "6b65b3180f1f1bd3b696d7933daf900747410c82931d220a3f57a98addb1c0fd",
+      "gitBlob": "99397830ddc11c8d7118272a4a3b2e59c8803891",
       "gitMode": "100644",
       "mode": "0o644"
     }

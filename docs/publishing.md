@@ -19,8 +19,8 @@ The original checklist was preparatory. Versions 1.2.8 and 1.2.9 were subsequent
 | Public reviewable source | The public repository is fuller-stack-dev/openclaw-pstack. The exact candidate source commit must be publicly available before release; private historical/operator evidence is not a public source input. |
 | File limits | CLI 0.23.3 ClawPack parser: max 10,000 files, 50 MiB combined unpacked bytes (and per file), 64 MiB decompressed tar stream, 256 KiB package.json; max 120 MiB compressed ClawPack transport. Multipart inline limit is 18 MiB (larger artifacts use staged upload). The release is far below all; pack tests enforce the tighter parser bounds. Future server policies may add limits. Skill-publish 10 MiB/file is a separate flow, not used here. |
 | Safe archive | Plain ustar, package/ prefix, regular files/directories only, no links/PAX/duplicate paths/macOS metadata; source-mode and extracted-doctor regression checks. Managed npm extraction renames upstream .gitignore to .npmignore; doctor reports that exact relocation and still verifies its pinned bytes and complete inventory, without rewriting the installed tree. |
-| Runtime-only shipping | Literal allowlist ships built runtime, two model-visible non-user-invocable guidance skills, 57 manual model-hidden route guides, native guidance/helpers, source integrity records, pinned upstream reference and public docs/licenses. Excludes adapter tests, evidence, artifacts, operator docs, verification dumps and sourcemaps. Upstream's own tests/assets stay only as byte-identical reference, never executed. |
-| License/rights | MIT root license retains Lauren Tan attribution and adds adapter owner; original upstream MIT license preserved. NOTICE names v0.15.36, commit/tree and independent adaptation. No official-Cursor/author endorsement claim. |
+| Runtime-only shipping | Literal allowlist ships built runtime, two model-visible non-user-invocable guidance skills, 58 manual model-hidden route guides, native guidance/helpers, source integrity records, pinned upstream reference and public docs/licenses. Excludes adapter tests, evidence, artifacts, operator docs, verification dumps and sourcemaps. Upstream's own tests/assets stay only as byte-identical reference, never executed. |
+| License/rights | MIT root license retains Lauren Tan attribution and adds adapter owner; original upstream MIT license preserved. NOTICE names v0.15.48, commit/tree and independent adaptation. No official-Cursor/author endorsement claim. |
 | Setup/maintenance docs | README covers requirements, registry/local install, hook consent, commands, role file, routes, limitations, security, troubleshooting and upstream refresh. fuller-stack-dev owns maintenance and GitHub issues. |
 | Optional icon | Not supplied; ClawHub uses the declared category glyph. Custom artwork is optional; if added later, ship assets/icon.png, valid PNG <=512 KiB. |
 | Honest capability/security metadata | No bundled credentials, private endpoints, obfuscated installer, remote unreviewed execution requirement, implicit publishing, telemetry or automated marketplace activity. Host tools/identity/permission gates remain authoritative; dormant automation is explicitly opt-in. |
@@ -76,7 +76,7 @@ must match its committed output pin. dist/ketchup-video.build.json binds the
 source commit, source/input digests, tool version and generated output hash;
 the printed pack receipt binds that manifest and output to the final tarball
 SHA256. The extracted doctor, plain ustar layout, original modes/dotfiles,
-573-source inventory, no-links/duplicate checks and no-overwrite rule remain.
+554-source inventory, no-links/duplicate checks and no-overwrite rule remain.
 
 ## Exact future commands
 
@@ -107,7 +107,7 @@ clawhub package publish /absolute/path/to/accepted.tgz \
 
 Do not use ordinary folder/GitHub publishing for this version: that path runs
 npm pack --ignore-scripts, which discards the upstream .gitignore. Supplying our
-verified .tgz preserves all 573 source files and exact artifact identity. The CLI
+verified .tgz preserves all 554 source files and exact artifact identity. The CLI
 supports a .tgz source for publish/dry-run even though help labels it as a folder
 or GitHub source. Registry ownership, package availability and security review
 are not established by a local dry-run. Never claim readiness means published.

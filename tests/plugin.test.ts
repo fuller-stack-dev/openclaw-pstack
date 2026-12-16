@@ -327,9 +327,12 @@ describe("verified commands and exact-session state", () => {
     await h.command("on");
     expect((await h.command("status")).text).not.toContain("blocked");
     const before = await store().entries();
+    expect((await h.command("status", { config: {} })).text)
+      .toContain("requires approved conversation access");
+    expect((await h.command("status", { config: {} })).text).not.toContain("is blocked");
     for (const hooks of [
-      {},
       { allowConversationAccess: false },
+      { allowConversationAccess: true, allowPromptModification: false },
       { allowConversationAccess: true, allowPromptInjection: false },
     ]) {
       expect(

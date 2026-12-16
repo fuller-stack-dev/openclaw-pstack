@@ -187,8 +187,16 @@ export function register(api: OpenClawPluginApi) {
         const mode = await readMode(state, identity);
         const active = await activeNative(api, owner, assertCurrent);
         const policy = ctx.config.plugins?.entries?.pstack?.hooks;
-        const blocked =
-          policy?.allowConversationAccess !== true || policy.allowPromptInjection === false;
+        const promptModification = policy && "allowPromptModification" in policy
+          ? policy.allowPromptModification
+          : policy && "allowPromptInjection" in policy
+            ? policy.allowPromptInjection
+            : undefined;
+        const hookStatus = policy?.allowConversationAccess === false || promptModification === false
+          ? "; stored mode only: prompt injection is blocked by explicit hook policy; inspect the runtime hook before use."
+          : policy?.allowConversationAccess !== true
+            ? "; prompt injection requires approved conversation access; inspect the runtime hook before use."
+            : "";
         return {
           text:
             "Pstack " +
@@ -197,9 +205,7 @@ export function register(api: OpenClawPluginApi) {
             ctx.sessionId +
             "; revision " +
             (mode?.revision ?? 0) +
-            (blocked
-              ? "; stored mode only: prompt injection is blocked by hook policy. Set plugins.entries.pstack.hooks.allowConversationAccess=true and do not disable allowPromptInjection; inspect the runtime hook before use."
-              : "") +
+            hookStatus +
             (active ? "; native " + active.record.setup.kind + " `" + active.record.id + "` at " + active.view.phase + " (" + active.view.status + ")" : "") +
             ignored,
         };

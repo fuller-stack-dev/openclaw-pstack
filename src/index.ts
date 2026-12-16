@@ -195,7 +195,7 @@ export function register(api: OpenClawPluginApi) {
         const hookStatus = policy?.allowConversationAccess === false || promptModification === false
           ? "; stored mode only: prompt injection is blocked by explicit hook policy; inspect the runtime hook before use."
           : policy?.allowConversationAccess !== true
-            ? "; prompt injection requires approved conversation access; inspect the runtime hook before use."
+            ? "; conversation access is unset in hook config; capability approval may still apply. Inspect the runtime hook before use."
             : "";
         return {
           text:

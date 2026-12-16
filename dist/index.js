@@ -5031,7 +5031,7 @@ function register(api) {
         const active = await activeNative(api, owner, assertCurrent);
         const policy = ctx.config.plugins?.entries?.pstack?.hooks;
         const promptModification = policy && "allowPromptModification" in policy ? policy.allowPromptModification : policy && "allowPromptInjection" in policy ? policy.allowPromptInjection : void 0;
-        const hookStatus = policy?.allowConversationAccess === false || promptModification === false ? "; stored mode only: prompt injection is blocked by explicit hook policy; inspect the runtime hook before use." : policy?.allowConversationAccess !== true ? "; prompt injection requires approved conversation access; inspect the runtime hook before use." : "";
+        const hookStatus = policy?.allowConversationAccess === false || promptModification === false ? "; stored mode only: prompt injection is blocked by explicit hook policy; inspect the runtime hook before use." : policy?.allowConversationAccess !== true ? "; conversation access is unset in hook config; capability approval may still apply. Inspect the runtime hook before use." : "";
         return {
           text: "Pstack " + (mode2?.active ? "on" : "off") + "; exact incarnation " + ctx.sessionId + "; revision " + (mode2?.revision ?? 0) + hookStatus + (active ? "; native " + active.record.setup.kind + " `" + active.record.id + "` at " + active.view.phase + " (" + active.view.status + ")" : "") + ignored
         };

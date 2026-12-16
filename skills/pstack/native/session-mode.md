@@ -59,10 +59,14 @@ Inactive sessions receive nothing. Missing/preparation-failed identity receives
 nothing plus an operational log, not a false state-corruption prompt. A real
 state lookup/schema error contributes an explicit FAILED CLOSED notice. Corruption
 is never silently reset, including by off. Current owner assertion and hook
-invocation lifetime checks stay host-owned. External installs require
-plugins.entries.pstack.hooks.allowConversationAccess=true and must not set
-allowPromptInjection:false. Status warns if this public config blocks the hook,
-but only runtime inspection/follow-up proves it is loaded and contributing.
+invocation lifetime checks stay host-owned. On hosts that support capability
+approval, an authorized operator approves Pstack’s declared conversation-read
+capability with `openclaw plugins enable pstack --accept-capabilities`. Otherwise,
+the operator can set `plugins.entries.pstack.hooks.allowConversationAccess=true`
+for Pstack only. Explicit denial blocks new injections without removing prior
+guidance from session history. `allowPromptModification: false` (called
+`allowPromptInjection` on older hosts) also blocks injection. Status reports
+explicit config blocks; inspect the runtime hook to verify registration.
 
 ## Idempotence, retention and recovery
 

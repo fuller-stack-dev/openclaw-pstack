@@ -10,6 +10,11 @@ import { defaultCache } from "../scripts/build-video.mjs";
 
 const root = resolve(import.meta.dirname, "..");
 
+test("declares only conversation read access for the prompt hook", async () => {
+  const manifest = JSON.parse(await readFile(join(root, "openclaw.plugin.json"), "utf8"));
+  assert.deepEqual(manifest.contracts.conversationAccess, ["read"]);
+});
+
 async function scratch(t) {
   const dir = await mkdtemp(
     join(process.platform === "darwin" ? "/private/tmp" : "/tmp", "pstack-pack-test-"),

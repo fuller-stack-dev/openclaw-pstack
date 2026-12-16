@@ -48,6 +48,7 @@
     }
   },
   "contracts": {
+    "conversationAccess": ["read"],
     "commandRuntimeCapabilities": ["subagents", "scheduledTurns"],
     "sessionScheduledTurns": ["requester-command"],
     "subagentProfiles": ["comment-sicko", "poteto-agent", "panel-reviewer", "panel-judge", "interrogate-adversary"],

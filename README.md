@@ -126,20 +126,25 @@ openclaw plugins install npm-pack:/absolute/path/openclaw-pstack-1.3.0-COMMIT.tg
 
 The local-source trust gate requires `--force` **only after reviewing that exact
 archive**; it does not grant conversation access. Review the host's separate
-capability-consent prompt. Add `pstack` to an existing
-`plugins.allow` list if you use one, preserving other entries. Enable the plugin
-and explicitly consent to the conversation hook:
+capability-consent prompt: Pstack declares `contracts.conversationAccess: ["read"]`
+for its prompt hook. Add `pstack` to an existing `plugins.allow` list if you use
+one, preserving other entries. An authorized operator can explicitly approve
+the plugin's declared capabilities when enabling it:
 
 ```sh
-openclaw plugins enable pstack
-openclaw config set plugins.entries.pstack.hooks.allowConversationAccess true
+openclaw plugins enable pstack --accept-capabilities
 openclaw plugins inspect pstack --runtime --json
 openclaw pstack doctor
 ```
 
-Do not set `allowPromptInjection: false` for this plugin if you expect active
-routing guidance. Config writes/reload affect host plugin and bundle-MCP runtimes;
-schedule them outside long active runs. Use the host's supported lifecycle and
+Where the host does not support capability approval for this hook, an authorized
+operator can instead set `plugins.entries.pstack.hooks.allowConversationAccess`
+to `true` for Pstack only. An explicit `false` blocks new hook injections; it
+does not remove guidance already stored in session history. Do not set
+`allowPromptModification: false` for Pstack (called `allowPromptInjection` on
+older hosts) if you expect active routing guidance. Config writes and reloads
+affect host plugin and bundle-MCP runtimes; schedule them outside long active
+runs. Use the host's supported lifecycle and
 approval flow; installation instructions are not authorization to restart a host.
 Inspect should show **before_prompt_build** and **before_tool_call**, never
 reply_dispatch. The latter only checks reserved pstack-tagged sessions_spawn calls;

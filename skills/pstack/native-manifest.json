@@ -434,8 +434,8 @@
     },
     {
       "path": "native/session-mode.md",
-      "bytes": 16853,
-      "sha256": "fcec8ea166ea52fcebe9cf19334e57f9cff0acc798bd70d2db27826423f02d98"
+      "bytes": 17173,
+      "sha256": "a5e7c9f3b1db5578b9c200910d75c489ddeaee7e6dcf60ed69c0dfee747c9016"
     },
     {
       "path": "native/trail-adapter.md",

@@ -327,9 +327,17 @@ describe("verified commands and exact-session state", () => {
     await h.command("on");
     expect((await h.command("status")).text).not.toContain("blocked");
     const before = await store().entries();
+    for (const config of [{}, { plugins: { entries: { pstack: { hooks: {} } } } }]) {
+      const status = (await h.command("status", { config })).text;
+      expect(status).toContain("capability approval may still apply");
+      expect(status).not.toContain("is blocked");
+    }
+    const modernAllowed = { allowConversationAccess: true, allowPromptModification: true, allowPromptInjection: false };
+    expect((await h.command("status", { config: { plugins: { entries: { pstack: { hooks: modernAllowed } } } } })).text)
+      .not.toContain("is blocked");
     for (const hooks of [
-      {},
       { allowConversationAccess: false },
+      { allowConversationAccess: true, allowPromptModification: false, allowPromptInjection: true },
       { allowConversationAccess: true, allowPromptInjection: false },
     ]) {
       expect(

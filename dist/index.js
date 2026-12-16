@@ -5030,9 +5030,10 @@ function register(api) {
         const mode2 = await readMode(state, identity);
         const active = await activeNative(api, owner, assertCurrent);
         const policy = ctx.config.plugins?.entries?.pstack?.hooks;
-        const blocked = policy?.allowConversationAccess !== true || policy.allowPromptInjection === false;
+        const promptModification = policy && "allowPromptModification" in policy ? policy.allowPromptModification : policy && "allowPromptInjection" in policy ? policy.allowPromptInjection : void 0;
+        const hookStatus = policy?.allowConversationAccess === false || promptModification === false ? "; stored mode only: prompt injection is blocked by explicit hook policy; inspect the runtime hook before use." : policy?.allowConversationAccess !== true ? "; conversation access is unset in hook config; capability approval may still apply. Inspect the runtime hook before use." : "";
         return {
-          text: "Pstack " + (mode2?.active ? "on" : "off") + "; exact incarnation " + ctx.sessionId + "; revision " + (mode2?.revision ?? 0) + (blocked ? "; stored mode only: prompt injection is blocked by hook policy. Set plugins.entries.pstack.hooks.allowConversationAccess=true and do not disable allowPromptInjection; inspect the runtime hook before use." : "") + (active ? "; native " + active.record.setup.kind + " `" + active.record.id + "` at " + active.view.phase + " (" + active.view.status + ")" : "") + ignored
+          text: "Pstack " + (mode2?.active ? "on" : "off") + "; exact incarnation " + ctx.sessionId + "; revision " + (mode2?.revision ?? 0) + hookStatus + (active ? "; native " + active.record.setup.kind + " `" + active.record.id + "` at " + active.view.phase + " (" + active.view.status + ")" : "") + ignored
         };
       }
       if (readOnly) {

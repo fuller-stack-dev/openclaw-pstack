@@ -1328,7 +1328,7 @@ describe("1.2 lane P-D: corrections, the lead retry, visible handoffs and the su
     const id = await framed(h);
     const handed = await h.run("pstack", "resume");
     for (const text of [handed.text, (await h.run("pstack", "resume")).text]) {
-      expect(text).toMatch(new RegExp("Handoff: owner session `" + h.key + "` \\(incarnation incarnation-1\\), native interrogate workflow `" + id + "`, phase reviewers\\. Pending children: `reviewers:0` \\(interrogate reviewers, run `run-1`\\), `reviewers:1` \\(interrogate reviewers, run `run-2`\\)\\. A scheduled continuation collects them unattended \\(next at \\d{4}-\\d\\d-\\d\\dT[0-9:.]+Z\\)\\. Resume with `/pstack resume " + id + "`; never respawn these children\\."));
+      expect(text).toMatch(new RegExp("Handoff: owner session `" + h.key + "` \\(incarnation incarnation-1\\), native interrogate workflow `" + id + "`, phase reviewers\\. Pending children: `reviewers:0` \\(interrogate reviewers, run `run-1`\\), `reviewers:1` \\(interrogate reviewers, run `run-2`\\)\\. A scheduled continuation is armed for unattended collection \\(next at \\d{4}-\\d\\d-\\d\\dT[0-9:.]+Z\\)\\. To resume manually, use `/pstack resume " + id + "`; never respawn these children\\."));
     }
     // Without the scheduler the reply says so, and still names the command.
     const bare = harness(), unscheduled = { runtime: { scheduledTurns: undefined } };

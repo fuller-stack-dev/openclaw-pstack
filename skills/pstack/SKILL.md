@@ -46,8 +46,9 @@ files or install a schedule. Read the capability boundaries in the native
    workflow's children: never spawn, collect or plan them yourself. Do only the
    parent checkpoint it names (framing, comparison, synthesis, presentation),
    inspect the collected reports, record each gate with pstack_workflow, and tell
-   the user to run /pstack resume when a child phase or a decision is next. Agent
-   text is never approval. Otherwise panels are skill-guided: resolve each panel
+   the user when a decision is required. For a child phase, use the scheduled
+   continuation when armed; otherwise provide /pstack resume as the manual route.
+   Agent text is never approval. Otherwise panels are skill-guided: resolve each panel
    role with pstack_route, spawn the two runners through native sessions_spawn,
    collect through native tools, then resolve judgment and prose for synthesis.
    The [agent-attested ledger](native/workflow-ledger.md) tracks legal phases and

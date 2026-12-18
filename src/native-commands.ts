@@ -80,8 +80,8 @@ export function handoff(record: RecordV1, view: View, now = Date.now()) {
   const next = view.schedules.filter(s => s.atMs > now).map(s => s.atMs).sort((a, b) => a - b)[0];
   return "Handoff: owner session `" + record.owner.sessionKey + "` (incarnation " + record.owner.sessionId + "), native " + record.setup.kind + " workflow `" + record.id + "`, phase " + view.phase + ". Pending children: " +
     pending.map(([slot, a]) => "`" + slot + "` (" + (view.snapshots[a.at(-1)!.snapshotId]?.role ?? "unknown role") + ", run `" + a.at(-1)!.runId + "`)").join(", ") + ". " +
-    (next !== undefined ? "A scheduled continuation collects them unattended (next at " + new Date(next).toISOString() + "). " : "No scheduled continuation is armed. ") +
-    "Resume with `/pstack resume " + record.id + "`; never respawn these children.";
+    (next !== undefined ? "A scheduled continuation is armed for unattended collection (next at " + new Date(next).toISOString() + "). To resume manually, use " : "No scheduled continuation is armed. Resume with ") +
+    "`/pstack resume " + record.id + "`; never respawn these children.";
 }
 /** The command reply; a due deliverable is quoted verbatim, since the host delivers this text unedited. */
 const summary = (record: RecordV1, view: View, notes: string[]) => {

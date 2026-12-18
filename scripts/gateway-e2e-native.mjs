@@ -574,7 +574,7 @@ try {
     // P-D: the handoff names its owner, the pending children with run ids, and the exact resume command.
     const handoffLine = handed.text.split("\n").find((line) => line.startsWith("Handoff: "));
     assert.ok(handoffLine, "handoff line in the reply: " + handed.text.slice(0, 1200));
-    assert.match(handoffLine, new RegExp("^Handoff: owner session `" + restartKey + "` \\(incarnation [^)]+\\), native interrogate workflow `" + second + "`, phase reviewers\\. Pending children: `reviewers:0` \\(interrogate reviewers, run `[^`]+`\\), `reviewers:1` \\(interrogate reviewers, run `[^`]+`\\)\\. A scheduled continuation collects them unattended \\(next at [0-9T:.-]+Z\\)\\. Resume with `/pstack resume " + second + "`; never respawn these children\\.$"));
+    assert.match(handoffLine, new RegExp("^Handoff: owner session `" + restartKey + "` \\(incarnation [^)]+\\), native interrogate workflow `" + second + "`, phase reviewers\\. Pending children: `reviewers:0` \\(interrogate reviewers, run `[^`]+`\\), `reviewers:1` \\(interrogate reviewers, run `[^`]+`\\)\\. A scheduled continuation is armed for unattended collection \\(next at [0-9T:.-]+Z\\)\\. To resume manually, use `/pstack resume " + second + "`; never respawn these children\\.$"));
     check("handoff reply names the owner, pending children with run ids, the armed continuation and the exact resume command", { handoff: handoffLine });
     await until(async () => settled() >= settledBefore + 2, "children finished", 60000);
     await stop();

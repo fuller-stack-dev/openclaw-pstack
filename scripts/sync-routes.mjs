@@ -29,6 +29,15 @@ export async function renderRoutes(root) {
   }
   await input("source-manifest.json");
   const routes = JSON.parse(await input("native/routes.json"));
+  const upstream = new Set([...sourcePaths].flatMap(path => {
+    const match = /^skills\/([^/]+)\/SKILL\.md$/.exec(path);
+    return match ? [match[1]] : [];
+  }));
+  const reviewed = [...routes.workflows, ...routes.principles, ...routes.unsupported];
+  const missing = [...upstream].filter(name => !reviewed.includes(name));
+  const stale = reviewed.filter(name => !upstream.has(name));
+  if (!upstream.size || missing.length || stale.length || new Set(reviewed).size !== reviewed.length)
+    throw Error("Review pinned skill coverage: " + JSON.stringify({ missing, stale, reviewed: reviewed.length, unique: new Set(reviewed).size }));
   const docs = {
     "workflows.md": await input("native/workflows.md"),
     "playbooks.md": await input("native/playbooks.md"),

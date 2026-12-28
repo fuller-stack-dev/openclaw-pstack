@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { cp, mkdir, mkdtemp, readFile, rm, symlink, writeFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
+import { sha } from "../scripts/pinned-source.mjs";
 import { syncRoutes } from "../scripts/sync-routes.mjs";
 
 const root = resolve(import.meta.dirname, "..");
@@ -110,4 +111,36 @@ test("linked generated roots and source inputs are refused without writing throu
   await symlink(linked, source);
   await assert.rejects(syncRoutes(dir), /Linked input/);
   assert.deepEqual(await readFile(linked), bytes);
+});
+
+test("missing principle or a stale alias stops generation before writing routes", async (t) => {
+  const dir = await fixture(t);
+  const file = join(dir, "skills/pstack/native/routes.json");
+  const routes = JSON.parse(await readFile(file, "utf8"));
+  const original = routes.principles[0];
+  routes.principles[0] = "principle-not-pinned";
+  await writeFile(file, JSON.stringify(routes));
+  await assert.rejects(syncRoutes(dir), (e) =>
+    e.message.includes(original) && e.message.includes("principle-not-pinned"));
+  await assert.rejects(readFile(generated(dir)), { code: "ENOENT" });
+});
+
+test("a refreshed source pin cannot omit new skills from the coverage decision", async (t) => {
+  const dir = await fixture(t);
+  const base = join(dir, "skills/pstack");
+  const manifest = join(base, "source-manifest.json");
+  const source = JSON.parse(await readFile(manifest, "utf8"));
+  for (const name of ["fixture-first", "fixture-second"]) {
+    const path = "skills/" + name + "/SKILL.md";
+    const bytes = Buffer.from("---\nname: " + name + "\n---\n");
+    await mkdir(join(base, "upstream/skills", name));
+    await writeFile(join(base, "upstream", path), bytes);
+    source.files.push({ path, bytes: bytes.length, sha256: sha(bytes) });
+    source.fileCount++;
+    source.sourceSkillCount++;
+  }
+  source.files.sort((a, b) => a.path < b.path ? -1 : a.path > b.path ? 1 : 0);
+  await writeFile(manifest, JSON.stringify(source));
+  await assert.rejects(syncRoutes(dir), /Review pinned skill coverage: .*fixture-first.*fixture-second/);
+  await assert.rejects(readFile(generated(dir)), { code: "ENOENT" });
 });
